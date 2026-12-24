@@ -211,6 +211,120 @@ textarea{resize:vertical;min-height:72px;line-height:1.5}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-size:14px;z-index:60;max-width:calc(100% - 32px);text-align:center;animation:rise .2s ease}
 .signed-out .barrow > *, .signed-out .progress{visibility:hidden}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* grammar course */
+.midbtns{justify-self:center;display:flex;gap:8px;min-width:0}
+.midbtns .bankbtn{white-space:nowrap}
+@media (max-width:360px){.midbtns{gap:6px}.midbtns .bankbtn{padding:0 11px}}
+.gbtn{position:relative;padding:0 14px}
+.gdot{position:absolute;top:4px;right:6px;width:8px;height:8px;border-radius:50%;background:var(--wrong)}
+.gsum{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.gsumtop{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:15px}
+.gsumtop span{color:var(--muted);font-size:13px}
+.gsumtop.small{font-size:13px;color:var(--muted)}
+.gbarwrap{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:10px 0 8px}
+.gbarwrap i{display:block;height:100%;background:var(--leaf);border-radius:4px}
+.gstatus{margin:10px 0 0;font-size:14px;line-height:1.6}
+.gnext,.grev{width:100%;text-align:left;display:grid;gap:4px;margin-top:14px;padding:16px;border-radius:var(--r);border:1.5px solid var(--leaf);background:var(--leaf-wash);color:var(--ink)}
+.gnext .k{font-size:12px;color:var(--leaf-ink);font-weight:600}
+.gnext .t{font-size:19px;font-weight:700;line-height:1.35}
+.gnext .s{font-size:13px;color:var(--muted)}
+.gnext .go{justify-self:end;font-weight:700;color:var(--leaf-ink);margin-top:4px}
+.grev{border-color:var(--wrong);background:var(--wrong-wash)}
+.grev b{color:var(--wrong)}
+.grev span{font-size:13px;color:var(--muted)}
+.gkick{margin:0;font-size:12.5px;color:var(--leaf-ink);font-weight:600}
+.gtitle{margin:4px 0 0;font-size:21px;line-height:1.35}
+.gsec{margin-top:22px}
+.gsec h3{margin:0 0 10px;font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+.gpts{margin:0;padding-left:20px;display:grid;gap:6px;line-height:1.65;font-size:15px}
+.gmodel{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--leaf);border-radius:12px;padding:12px 14px}
+.gmodel .en,.gex .en,.gdrill .ans{font-family:var(--font-en);font-size:17px;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.gmodel .zh,.gex .zh{margin:4px 0 0;color:var(--muted);font-size:14px;border-top:0;padding-top:0}
+.gsec a,.gmodel a{color:var(--leaf-ink);font-weight:600}
+.gbtns .grow{flex:1 1 120px}
+.gex{padding:10px 0;border-bottom:1px solid var(--line)}
+.gex:last-child{border-bottom:0}
+.gex .tag{margin-bottom:6px}
+.gspk{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--card);vertical-align:middle;margin-left:4px;padding:0}
+.gspk svg{width:15px;height:15px;fill:none;stroke:var(--leaf-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gfx{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.gfx p{margin:0}
+.gfx .w{font-family:var(--font-en);color:var(--wrong);text-decoration:line-through;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.gfx .r{font-family:var(--font-en);color:var(--leaf-ink);font-weight:600;margin-top:4px;overflow-wrap:anywhere}
+.gfx .why{font-size:13px;color:var(--muted);margin-top:4px}
+.gdrill{padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.gdrill .q{margin:0 0 8px;font-size:15px;line-height:1.55}
+.gdrill textarea{min-height:52px}
+.gdrill .ans{margin-top:6px;color:var(--leaf-ink);font-weight:600}
+.gmk{margin:0 0 10px;font-size:15px;line-height:1.6}
+.gfb{display:grid;gap:8px;margin-top:12px}
+.gfi{border-radius:12px;padding:10px 12px;border:1px solid var(--line);background:var(--card)}
+.gfi.ok{border-color:var(--leaf)}
+.gfi.no{border-color:var(--wrong)}
+.gfi p{margin:0}
+.gfi .mine{font-family:var(--font-en);overflow-wrap:anywhere}
+.gfi .fix{font-family:var(--font-en);color:var(--leaf-ink);font-weight:600;margin-top:6px;overflow-wrap:anywhere}
+.gfi .why{font-size:13px;color:var(--muted);margin-top:4px}
+.gtip{margin:4px 0 0;font-size:14px;color:var(--leaf-ink)}
+.gcap{margin:8px 0 0;font-size:13.5px;color:var(--muted);line-height:1.55;text-align:center}
+.gtl{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.gtl .ax{stroke:var(--muted);stroke-width:2}
+.gtl .axh,.gtl .ah{fill:var(--muted)}
+.gtl .now{stroke:var(--wrong);stroke-width:2;stroke-dasharray:4 3}
+.gtl .tnow{fill:var(--wrong);font-size:12px;font-weight:700;text-anchor:middle}
+.gtl .tside{fill:var(--muted);font-size:11px}
+.gtl .dot{fill:var(--leaf)}
+.gtl .dot.f{fill:var(--card);stroke:var(--leaf);stroke-width:2.5;stroke-dasharray:3 2}
+.gtl .arc{fill:none;stroke:var(--leaf);stroke-width:3;stroke-linecap:round}
+.gtl .ah{fill:var(--leaf)}
+.gtl .band{fill:var(--leaf-wash);stroke:var(--leaf);stroke-width:2}
+.gtl .wave{fill:none;stroke:var(--leaf);stroke-width:2}
+.gtl .lead{stroke:var(--line);stroke-width:1.5}
+.gtl .lbl{fill:var(--ink);font-size:12px;font-weight:600;text-anchor:middle}
+.gblocks{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px}
+.gbrow{display:flex;flex-wrap:wrap;gap:6px}
+.gb{display:inline-block;padding:6px 10px;border-radius:8px;font-family:var(--font-en);font-size:15px;font-weight:600;border:1.5px solid}
+.gb.s{background:#e6effb;border-color:#5b8fd6;color:#24518f}
+.gb.v{background:var(--leaf-wash);border-color:var(--leaf);color:var(--leaf-ink)}
+.gb.o{background:#fdf0e1;border-color:#e0a050;color:#8a5413}
+.gb.x{background:var(--paper);border-color:var(--line);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gb.s{background:#17263b;color:#9cc2f2;border-color:#4d7cc0}:root:not([data-theme="light"]) .gb.o{background:#33250f;color:#f1c07e;border-color:#b98232}}
+:root[data-theme="dark"] .gb.s{background:#17263b;color:#9cc2f2;border-color:#4d7cc0}
+:root[data-theme="dark"] .gb.o{background:#33250f;color:#f1c07e;border-color:#b98232}
+.glegend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted);margin-top:2px}
+.glegend i.gb{width:12px;height:12px;padding:0;border-radius:3px;vertical-align:-1px;margin-right:4px}
+.gvs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:420px){.gvs{grid-template-columns:1fr}}
+.gcol{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;border-top:4px solid var(--leaf)}
+.gcol.c1{border-top-color:#e0a050}
+.gcol b{font-size:14px}
+.gcol ul{margin:6px 0 0;padding-left:18px;font-family:var(--font-en);font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.gscale{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px}
+.gsrow{display:grid;grid-template-columns:minmax(92px,auto) 1fr auto;gap:10px;align-items:center}
+.gsl{font-family:var(--font-en);font-weight:600;font-size:14.5px}
+.gsbar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.gsbar i{display:block;height:100%;background:var(--leaf);border-radius:6px}
+.gsn{font-size:12.5px;color:var(--muted);min-width:4em;text-align:right}
+.gsends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.gnest{border:2px solid var(--leaf);border-radius:14px;padding:10px;background:var(--card)}
+.gnest .gnest{margin-top:8px;border-color:#e0a050;background:var(--paper)}
+.gnest .gnest .gnest{border-color:#5b8fd6;background:var(--card)}
+.gnh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.gnh b{font-family:var(--font-en);font-size:20px}
+.gnh span{font-family:var(--font-en);font-size:14px;color:var(--muted)}
+.gbr{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}
+.gbi,.gbt{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px;font-family:var(--font-en);font-size:15.5px;font-weight:600;text-align:center}
+.gbi{border-color:#5b8fd6}
+.gbt{border-color:var(--leaf)}
+.garrow{font-size:22px;color:var(--muted)}
+.gweek{margin-top:18px}
+.gweek h3{margin:0 0 6px;font-size:15px}
+.gweek ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.gweek li button{width:100%;display:grid;grid-template-columns:86px 1fr 20px;gap:8px;align-items:center;text-align:left;padding:10px 4px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font-size:14px}
+.gweek li button .d{font-family:var(--font-mono);font-size:12px;color:var(--muted)}
+.gweek li button .i{color:var(--leaf-ink);font-weight:700;text-align:center}
+.gweek li button.done .t{color:var(--muted)}
+.gweek li button.today{background:var(--leaf-wash)}
 </style>
 </head>
 <body class="signed-out">
@@ -220,7 +334,7 @@ textarea{resize:vertical;min-height:72px;line-height:1.5}
     <button class="round" id="btnRefresh" aria-label="重新整理，換一組新題目" title="重新整理">
       <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
     </button>
-    <button class="bankbtn" id="btnBank" aria-label="單字庫">單字庫 <span class="count" id="bankCount">0</span></button>
+    <div class="midbtns"><button class="bankbtn" id="btnBank" aria-label="單字庫">單字庫 <span class="count" id="bankCount">0</span></button><button class="bankbtn gbtn" id="btnGram" aria-label="文法課" hidden>文法課<i class="gdot" hidden></i></button></div>
     <button class="round" id="btnAdd" aria-label="新增單字" title="新增單字">
       <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
     </button>
@@ -1425,9 +1539,274 @@ async function autoLearnOld(){
   if (old.length) toast(`有 ${old.length} 個字已經連續答對 ${MASTER_RUN} 次，移到「已學會」了`);
 }
 
+/* ---------- 文法課（只給主人用）：課程內容在 grammar.json，進度存在雲端 settings.grammar ----------
+   每週：週一～週四新課、週五複習、週六 U2 歌曲任務、週日休息。學完的課在 1、3、7 天後自動排複習。 */
+let GR = null;
+async function loadGrammar(){ if (GR) return GR; const r = await fetch(`grammar.json?t=${Date.now()}`, { cache: "no-store" }); if (!r.ok) throw new Error("grammar " + r.status); GR = await r.json(); return GR; }
+const DOW = ["日","一","二","三","四","五","六"];
+function dKey(d = new Date()){ const p = n => String(n).padStart(2,"0"); return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`; }
+function dParse(k){ const [y, m, d] = String(k).split("-").map(Number); return new Date(y, m - 1, d); }
+function dAdd(k, n){ const d = dParse(k); d.setDate(d.getDate() + n); return dKey(d); }
+function dLabel(k){ const d = dParse(k); return `${d.getMonth()+1}/${d.getDate()}（${DOW[d.getDay()]}）`; }
+function gState(){ const g = Store.settings.grammar || {}; return { start: g.start || (GR && GR.defaultStart) || dKey(), done: { ...(g.done || {}) }, rev: { ...(g.rev || {}) }, notes: (g.notes || []).slice() }; }
+function gSave(st){ Store.settings.grammar = st; updateGramDot(); return Store.saveSettings({ grammar: st }); }
+function gSessions(st = gState()){
+  const out = [];
+  GR.weeks.forEach((w, wi) => {
+    const base = dAdd(st.start, wi * 7);
+    w.L.forEach((l, li) => out.push({ id: `w${wi+1}-${li+1}`, kind: "lesson", w: wi + 1, n: li + 1, title: l.t, lesson: l, week: w, date: dAdd(base, li) }));
+    out.push({ id: `w${wi+1}-r`, kind: "review", w: wi + 1, title: `第 ${wi+1} 週總複習`, week: w, date: dAdd(base, 4) });
+    out.push({ id: `w${wi+1}-s`, kind: "song", w: wi + 1, title: `歌曲任務：${w.song.t}`, week: w, date: dAdd(base, 5) });
+  });
+  return out;
+}
+function gLessonById(id){ const m = /^w(\d+)-(\d)$/.exec(id); if (!m) return null; const w = GR.weeks[+m[1] - 1]; return w && w.L[+m[2] - 1] ? { w: +m[1], n: +m[2], lesson: w.L[+m[2] - 1], week: w } : null; }
+function gDue(st){ const t = dKey(); return Object.keys(st.rev).filter(id => st.rev[id].s < 3 && st.rev[id].next <= t && gLessonById(id)); }
+function updateGramDot(){
+  const b = $("#btnGram"); if (!b || b.hidden || !GR) return;
+  const st = gState(), t = dKey(), next = gSessions(st).find(s => !st.done[s.id]);
+  b.querySelector(".gdot").hidden = !((next && next.date <= t) || gDue(st).length);
+}
+function gSpeak(text){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = 0.9; speechSynthesis.speak(u); } catch {} }
+const SPK = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>`;
+function spkBtn(text){ return `<button class="gspk" type="button" data-say="${escapeHtml(text)}" aria-label="唸出來">${SPK}</button>`; }
+
+/* 圖示：時間軸（SVG）、句子積木、左右對照、強弱尺、範圍套圈、條件分支 */
+function gDiagram(dg){
+  if (!dg) return "";
+  const cap = dg.c ? `<p class="gcap">${escapeHtml(dg.c)}</p>` : "";
+  if (dg.k === "tl"){
+    const X = x => Math.round(160 + 132 * x), Y = 84, cl = x => Math.max(52, Math.min(268, x));
+    let s = `<svg class="gtl" viewBox="0 0 320 122" role="img" aria-label="時間軸：${escapeHtml(dg.c || "")}">
+      <defs><marker id="gah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+      <line x1="16" y1="${Y}" x2="300" y2="${Y}" class="ax"/><path d="M304 ${Y}l-9-5v10z" class="axh"/>
+      <line x1="160" y1="${Y - 46}" x2="160" y2="${Y + 8}" class="now"/>
+      <text x="160" y="${Y + 26}" class="tnow">現在</text><text x="18" y="${Y + 26}" class="tside">過去</text><text x="300" y="${Y + 26}" class="tside" text-anchor="end">未來</text>`;
+    dg.m.forEach((m, i) => {
+      const ly = 16 + i * 17;
+      if (m.t === "dot"){ s += `<circle cx="${X(m.x)}" cy="${Y}" r="7" class="dot${m.f ? " f" : ""}"/><line x1="${X(m.x)}" y1="${ly + 4}" x2="${X(m.x)}" y2="${Y - 9}" class="lead"/><text x="${cl(X(m.x))}" y="${ly}" class="lbl">${escapeHtml(m.l)}</text>`; }
+      else if (m.t === "arc"){ const a = X(m.a), b = X(m.b), mid = (a + b) / 2; s += `<circle cx="${a}" cy="${Y}" r="5" class="dot"/><path d="M${a} ${Y - 6}Q${mid} ${Y - 58} ${b - 2} ${Y - 9}" class="arc" marker-end="url(#gah)"/><text x="${cl(mid)}" y="${ly}" class="lbl">${escapeHtml(m.l)}</text>`; }
+      else if (m.t === "band"){ const a = X(m.a), b = X(m.b); s += `<rect x="${a}" y="${Y - 10}" width="${b - a}" height="20" rx="10" class="band"/><path d="M${a + 8} ${Y}q6-7 12 0t12 0t12 0t12 0" class="wave"/><text x="${cl((a + b) / 2)}" y="${ly}" class="lbl">${escapeHtml(m.l)}</text>`; }
+      else if (m.t === "repeat"){ for (let x = X(m.a); x <= X(m.b); x += 22) s += `<circle cx="${x}" cy="${Y}" r="4.5" class="dot"/>`; s += `<text x="160" y="${ly}" class="lbl">${escapeHtml(m.l)}</text>`; }
+    });
+    return s + `</svg>${cap}`;
+  }
+  if (dg.k === "blocks"){
+    const role = { s: "主詞", v: "動詞", o: "受詞／名詞", x: "其他" };
+    const used = new Set(); dg.rows.forEach(r => r.forEach(([, k]) => used.add(k)));
+    return `<div class="gblocks">${dg.rows.map(r => `<div class="gbrow" lang="en">${r.map(([t, k]) => `<span class="gb ${k}">${escapeHtml(t)}</span>`).join("")}</div>`).join("")}
+      <div class="glegend">${["s","v","o","x"].filter(k => used.has(k)).map(k => `<span><i class="gb ${k}"></i>${role[k]}</span>`).join("")}</div></div>${cap}`;
+  }
+  if (dg.k === "vs") return `<div class="gvs">${[dg.a, dg.b].map((c, i) => `<div class="gcol c${i}"><b>${escapeHtml(c.h)}</b><ul lang="en">${c.l.map(x => `<li>${escapeHtml(x)}</li>`).join("")}</ul></div>`).join("")}</div>${cap}`;
+  if (dg.k === "scale") return `<div class="gscale">${dg.items.map(([l, v, n]) => `<div class="gsrow"><span class="gsl" lang="en">${escapeHtml(l)}</span><span class="gsbar"><i style="width:${v}%"></i></span><span class="gsn">${escapeHtml(n || "")}</span></div>`).join("")}${dg.lo || dg.hi ? `<div class="gsends"><span>${escapeHtml(dg.lo)}</span><span>${escapeHtml(dg.hi)} →</span></div>` : ""}</div>${cap}`;
+  if (dg.k === "nest"){ let h = ""; for (let i = dg.items.length - 1; i >= 0; i--){ const [l, ex] = dg.items[i]; h = `<div class="gnest n${i}"><div class="gnh"><b lang="en">${escapeHtml(l)}</b><span lang="en">${escapeHtml(ex)}</span></div>${h}</div>`; } return h + cap; }
+  if (dg.k === "branch") return `<div class="gbr" lang="en"><div class="gbi">${escapeHtml(dg.if)}</div><div class="garrow" aria-hidden="true">→</div><div class="gbt">${escapeHtml(dg.then)}</div></div>${cap}`;
+  return "";
+}
+
+function gShow(html){
+  panel.innerHTML = `<div class="grab"></div>` + html;
+  panel.scrollTop = 0;
+  const x = panel.querySelector(".x"); if (x) x.onclick = closeSheet;
+  const back = panel.querySelector("#gBack"); if (back) back.onclick = gHome;
+  panel.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say));
+  panel.querySelectorAll("[data-reveal]").forEach(b => b.onclick = () => { const t = panel.querySelector("#" + b.dataset.reveal); if (t){ t.hidden = false; b.hidden = true; } });
+}
+const gHead = (back = true) => `<div class="phead">${back ? `<button class="linkbtn" id="gBack">‹ 文法課</button>` : `<h2>文法課</h2>`}<button class="x" aria-label="關閉">×</button></div>`;
+
+async function openGrammar(){
+  openSheet(`${gHead(false)}<p class="loading"><span class="dot"></span>載入課程…</p>`);
+  try { await loadGrammar(); } catch { gShow(`${gHead(false)}<p class="note err">課程讀不到，請按左上角重新整理再試一次。</p>`); return; }
+  gHome();
+}
+
+function gHome(){
+  const st = gState(), all = gSessions(st), t = dKey();
+  const doneN = all.filter(s => st.done[s.id]).length, next = all.find(s => !st.done[s.id]);
+  const behind = all.filter(s => s.date < t && !st.done[s.id]).length;
+  const due = gDue(st), end = all[all.length - 1].date, pct = Math.round(doneN / all.length * 100);
+  let status;
+  if (!next) status = `🎉 全部上完了！你可以從課程總表挑任何一堂再複習。`;
+  else if (t < st.start) status = `課程從 <b>${dLabel(st.start)}</b> 開始。想提早上也可以，直接按下面的「開始上課」，進度會往前超前。`;
+  else if (behind > 1) status = `照計畫落後 ${behind} 堂。沒關係，從下一堂接著上就好，不用補到一天好幾堂。`;
+  else if (dParse(t).getDay() === 0 && (!next || next.date > t)) status = `今天星期日，是休息日 😌`;
+  else status = next.date > t ? `今天的課已經完成，明天見！` : `今天的進度：<b>${escapeHtml(next.title)}</b>`;
+  const nextCard = next ? `<button class="gnext" id="gNext">
+      <span class="k">${next.kind === "lesson" ? `第 ${next.w} 週・第 ${next.n} 堂` : next.kind === "review" ? `第 ${next.w} 週・週五總複習` : `第 ${next.w} 週・週六歌曲任務`}・預定 ${dLabel(next.date)}</span>
+      <span class="t">${escapeHtml(next.title)}</span><span class="s">${escapeHtml(next.week.topic)}</span><span class="go">開始上課 →</span></button>` : "";
+  gShow(`${gHead(false)}
+    <div class="gsum">
+      <div class="gsumtop"><b>12 週・${all.length} 堂</b><span>每天約 15 分鐘</span></div>
+      <div class="gbarwrap" aria-label="完成 ${doneN} 堂"><i style="width:${pct}%"></i></div>
+      <div class="gsumtop small"><span>已完成 ${doneN}／${all.length} 堂</span><span>預計 ${dLabel(end)} 上完</span></div>
+      <p class="gstatus">${status}</p>
+    </div>
+    ${due.length ? `<button class="grev" id="gRev"><b>今日複習 ${due.length} 句</b><span>1～3 分鐘，先回想再上新課 →</span></button>` : ""}
+    ${nextCard}
+    <div class="row gbtns" style="margin-top:14px"><button class="ghost grow" id="gAll">課程總表</button><button class="ghost grow" id="gNotes">錯誤本（${st.notes.length}）</button></div>
+    <div class="note" style="margin-top:14px;line-height:1.7"><b style="color:var(--ink)">每天這樣上：</b>先做「今日複習」→ 看圖和重點 → 背一句標準例句 → 做中翻英 → 用自己的生活造句，按「AI 批改」或「複製給 Claude」→ 錯的存進錯誤本。<br>${escapeHtml(GR.plan)}。</div>`);
+  if (next) $("#gNext").onclick = () => gOpen(next.id);
+  if (due.length) $("#gRev").onclick = () => gReview(due);
+  $("#gAll").onclick = gOverview; $("#gNotes").onclick = gNotesView;
+}
+
+function gOpen(id){ const s = gSessions().find(x => x.id === id); if (!s) return gHome(); if (s.kind === "lesson") gLesson(s); else if (s.kind === "review") gWeekReview(s); else gSong(s); }
+
+function gDoneBtn(s){ const st = gState(); return st.done[s.id] ? `<p class="hint">✓ 已在 ${dLabel(st.done[s.id])} 完成。再上一次也很好！</p><button class="primary" id="gDone">回到文法課</button>` : `<button class="primary" id="gDone">完成這一堂 ✓</button>`; }
+async function gFinish(s){
+  const st = gState();
+  if (st.done[s.id]) return gHome();
+  const t = dKey(); st.done[s.id] = t;
+  if (s.kind === "lesson") st.rev[s.id] = { s: 0, next: dAdd(t, 1) };
+  await gSave(st);
+  const doneN = gSessions(st).filter(x => st.done[x.id]).length;
+  popCard(`<div class="big">完成！</div><div class="sub">第 ${doneN} 堂 ✓</div><div class="hearts">📘✨</div><div class="w">${s.kind === "lesson" ? "這句會在明天、3 天後、一週後出現在「今日複習」" : "明天繼續加油"}</div>`, 2600);
+  gHome();
+}
+
+function gDrillsHtml(drills, prefix){
+  return drills.map((d, i) => `<div class="gdrill">
+      <p class="q">${i + 1}. ${escapeHtml(d.zh)}</p>
+      <textarea class="en gans" data-q="${escapeHtml(d.zh)}" data-key="${escapeHtml(d.en)}" rows="2" placeholder="先自己翻成英文" autocapitalize="sentences"></textarea>
+      <button class="linkbtn" type="button" data-reveal="${prefix}a${i}">看答案</button>
+      <p class="ans" id="${prefix}a${i}" hidden lang="en">${escapeHtml(d.en)} ${spkBtn(d.en)}</p></div>`).join("");
+}
+function gPractice(s, makePrompt){
+  return `<section class="gsec"><h3>換你造句</h3><p class="gmk">${escapeHtml(makePrompt)}</p>
+    <textarea class="en" id="gMake" rows="3" placeholder="用英文寫，寫錯沒關係"></textarea>
+    <div class="row gbtns" style="margin-top:10px"><button class="ghost grow" id="gCheck" type="button">AI 幫我批改</button><button class="ghost grow" id="gCopy" type="button">複製給 Claude</button></div>
+    <div id="gAI"></div></section>${gDoneBtn(s)}`;
+}
+function gCollect(){
+  const items = [...panel.querySelectorAll(".gans")].filter(t => t.value.trim()).map(t => ({ q: t.dataset.q, key: t.dataset.key, a: t.value.trim() }));
+  const mk = $("#gMake"); if (mk && mk.value.trim()) items.push({ q: "自己造句", key: "", a: mk.value.trim() });
+  return items;
+}
+function gBindPractice(s, topic, points){
+  $("#gDone").onclick = () => gFinish(s);
+  $("#gCopy").onclick = async () => {
+    const items = gCollect();
+    if (!items.length){ toast("先寫一句再複製"); return; }
+    const txt = `文法課 ${s.id}「${s.title}」\n` + items.map(x => `${x.q === "自己造句" ? "造句" : x.q}：${x.a}`).join("\n") + `\n請幫我批改`;
+    try { await navigator.clipboard.writeText(txt); toast("已複製，貼給 Claude 就能上課"); } catch { toast("複製失敗，請手動選取文字"); }
+  };
+  $("#gCheck").onclick = async () => {
+    const items = gCollect(), box = $("#gAI");
+    if (!items.length){ toast("先寫一句再請 AI 批改"); return; }
+    box.innerHTML = `<p class="note loading"><span class="dot"></span>AI 批改中，大約 10 秒…</p>`;
+    const prompt = `You are a warm, clear English teacher for Sam, a Taiwanese adult learner (intermediate level) who is learning grammar.
+Today's grammar point: "${topic}". Key rules: ${points.join(" / ")}
+Check each answer below. "q" is the Chinese meaning he wanted to say (or "自己造句" for a free sentence about his own life), "key" is a model answer (other correct wordings are fine), "a" is what he wrote.
+Judge whether "a" is correct, natural English that says what "q" means. Ignore capitalization and missing final punctuation.
+Return ONLY JSON: {"items":[{"ok":true or false,"fixed":"the corrected, natural English (keep his idea; same as his sentence if already fine)","why":"Traditional Chinese (Taiwan), one short plain sentence explaining the main fix; empty string if ok"}],"tip":"one short encouraging sentence in Traditional Chinese (Taiwan)"}
+Answers: ${JSON.stringify(items)}`;
+    try {
+      const j = await AI.call(prompt, 0.2), res = Array.isArray(j.items) ? j.items : [];
+      box.innerHTML = `<div class="gfb">${items.map((x, i) => { const r = res[i] || {}; const ok = r.ok === true;
+        return `<div class="gfi ${ok ? "ok" : "no"}"><p class="mine" lang="en">${ok ? "✓" : "✗"} ${escapeHtml(x.a)}</p>${ok ? "" : `<p class="fix" lang="en">→ ${escapeHtml(r.fixed || "")} ${r.fixed ? spkBtn(r.fixed) : ""}</p><p class="why">${escapeHtml(r.why || "")}</p><button class="linkbtn" type="button" data-note="${i}">存進錯誤本</button>`}</div>`; }).join("")}
+        ${j.tip ? `<p class="gtip">${escapeHtml(j.tip)}</p>` : ""}</div>`;
+      box.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say));
+      box.querySelectorAll("[data-note]").forEach(b => b.onclick = async () => {
+        const x = items[+b.dataset.note], r = res[+b.dataset.note] || {};
+        const st = gState(); st.notes.unshift({ d: dKey(), w: x.a, r: r.fixed || x.key, why: r.why || "", src: s.title }); await gSave(st);
+        b.textContent = "✓ 已存進錯誤本"; b.disabled = true;
+      });
+    } catch (e){ box.innerHTML = `<p class="note err">${escapeHtml(e.userMessage || "AI 暫時不能用，可以按「複製給 Claude」改請 Claude 批改。")}</p>`; }
+  };
+}
+
+function gLesson(s){
+  const l = s.lesson, w = s.week;
+  gShow(`${gHead()}
+    <p class="gkick">第 ${s.w} 週・第 ${s.n} 堂・${escapeHtml(w.topic)}</p>
+    <h2 class="gtitle">${escapeHtml(l.t)}</h2>
+    ${s.n === 1 ? `<p class="note" style="margin-top:8px">${escapeHtml(w.why)}</p>` : ""}
+    <section class="gsec"><h3>一看就懂</h3>${gDiagram(l.dg)}</section>
+    <section class="gsec"><h3>重點</h3><ul class="gpts">${l.pt.map(p => `<li>${escapeHtml(p)}</li>`).join("")}</ul></section>
+    <section class="gsec"><h3>標準例句：背這一句</h3><div class="gmodel"><p class="en" lang="en">${escapeHtml(l.m.en)} ${spkBtn(l.m.en)}</p><p class="zh">${escapeHtml(l.m.zh)}</p></div></section>
+    <section class="gsec"><h3>你的生活例句</h3>${l.ex.map(e => `<div class="gex"><span class="tag">${escapeHtml(e.tag)}</span><p class="en" lang="en">${escapeHtml(e.en)} ${spkBtn(e.en)}</p><p class="zh">${escapeHtml(e.zh)}</p></div>`).join("")}</section>
+    ${l.fx.length ? `<section class="gsec"><h3>你以前說過的（口說練習裡的真實句子）</h3>${l.fx.map(f => `<div class="gfx"><p class="w" lang="en">✗ ${escapeHtml(f.w)}</p><p class="r" lang="en">✓ ${escapeHtml(f.r)}</p><p class="why">${escapeHtml(f.why)}</p></div>`).join("")}</section>` : ""}
+    <section class="gsec"><h3>中翻英：先想，再看答案</h3>${gDrillsHtml(l.dr, "d")}</section>
+    ${gPractice(s, l.mk)}`);
+  gBindPractice(s, l.t, l.pt);
+}
+
+function gWeekReview(s){
+  const w = s.week;
+  gShow(`${gHead()}
+    <p class="gkick">第 ${s.w} 週・週五總複習・${escapeHtml(w.topic)}</p>
+    <h2 class="gtitle">把這週的 4 句標準例句叫出來</h2>
+    <p class="note" style="margin-top:8px">先看中文，自己說出英文，再按「看答案」對照。說不出來的那堂，可以回課程總表再看一次。</p>
+    <section class="gsec"><h3>回想標準例句</h3>${w.L.map((l, i) => `<div class="gdrill"><p class="q">${i + 1}. ${escapeHtml(l.t)}<br><span style="color:var(--muted)">${escapeHtml(l.m.zh)}</span></p>
+      <button class="linkbtn" type="button" data-reveal="m${i}">看答案</button><p class="ans" id="m${i}" hidden lang="en">${escapeHtml(l.m.en)} ${spkBtn(l.m.en)}</p></div>`).join("")}</section>
+    <section class="gsec"><h3>混合中翻英</h3>${gDrillsHtml(w.L.map(l => l.dr[1]), "r")}</section>
+    ${gPractice(s, `用這週學到的句型，寫 3～4 句話介紹你自己（工作、旅行或最近的生活都可以）。`)}`);
+  gBindPractice(s, w.topic, w.L.map(l => l.t));
+}
+
+function gSong(s){
+  const w = s.week, q = encodeURIComponent(`U2 ${w.song.t} lyrics`);
+  gShow(`${gHead()}
+    <p class="gkick">第 ${s.w} 週・週六歌曲任務・${escapeHtml(w.topic)}</p>
+    <h2 class="gtitle" lang="en">U2 — ${escapeHtml(w.song.t)}</h2>
+    <div class="gmodel" style="margin-top:12px"><p class="zh" style="color:var(--ink);font-size:15px;line-height:1.7">${escapeHtml(w.song.n)}</p></div>
+    <section class="gsec"><h3>今天的任務（約 15 分鐘）</h3><ol class="gpts">
+      <li>找有歌詞的版本，邊看邊聽兩遍：<a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">在 YouTube 搜尋</a></li>
+      <li>找出這週學的句型（${escapeHtml(w.topic)}）出現在哪幾句。</li>
+      <li>把那句貼給 Claude，說「幫我拆這句」，我會用這週的文法幫你解析。</li>
+      <li>跟著唱一段，練連音。</li></ol></section>
+    <section class="gsec"><h3>這週的 4 個重點</h3><ul class="gpts">${w.L.map(l => `<li>${escapeHtml(l.t)}</li>`).join("")}</ul></section>
+    ${gDoneBtn(s)}`);
+  $("#gDone").onclick = () => gFinish(s);
+}
+
+function gReview(ids){
+  let i = 0;
+  const step = () => {
+    if (i >= ids.length){ toast("今日複習完成！"); gHome(); return; }
+    const x = gLessonById(ids[i]), l = x.lesson;
+    gShow(`${gHead()}
+      <p class="gkick">今日複習 ${i + 1}／${ids.length}・第 ${x.w} 週第 ${x.n} 堂</p>
+      <h2 class="gtitle">${escapeHtml(l.t)}</h2>
+      <div class="gmodel" style="margin-top:14px"><p class="zh" style="font-size:17px;color:var(--ink)">${escapeHtml(l.m.zh)}</p>
+        <p class="hint" style="text-align:left">先在心裡（或小聲）說出英文，再看答案</p>
+        <button class="ghost" type="button" id="gShowAns" style="margin-top:8px">看答案</button>
+        <p class="en" id="gAns" hidden lang="en" style="margin-top:10px">${escapeHtml(l.m.en)} ${spkBtn(l.m.en)}</p></div>
+      <div class="row gbtns" id="gRate" hidden style="margin-top:16px"><button class="ghost grow" id="gForgot">忘了，明天再考</button><button class="primary grow" id="gKnew" style="margin-top:0">記得 ✓</button></div>`);
+    $("#gShowAns").onclick = () => { $("#gAns").hidden = false; $("#gShowAns").hidden = true; $("#gRate").hidden = false; };
+    const rate = async ok => {
+      const st = gState(), r = st.rev[ids[i]] || { s: 0 };
+      st.rev[ids[i]] = ok ? { s: r.s + 1, next: dAdd(dKey(), [2, 4, 0][r.s] || 1) } : { s: r.s, next: dAdd(dKey(), 1) };
+      await gSave(st); i++; step();
+    };
+    $("#gKnew").onclick = () => rate(true); $("#gForgot").onclick = () => rate(false);
+  };
+  step();
+}
+
+function gOverview(){
+  const st = gState(), all = gSessions(st), t = dKey();
+  const icon = s => st.done[s.id] ? "✓" : s.date === t ? "●" : "";
+  gShow(`${gHead()}
+    <h2 class="gtitle">課程總表</h2>
+    <p class="note" style="margin-top:8px">${escapeHtml(GR.plan)}。每天約 15 分鐘，從 ${dLabel(st.start)} 到 ${dLabel(all[all.length - 1].date)}，共 ${all.length} 堂。點任何一堂都能進去上或複習。</p>
+    ${GR.weeks.map((w, wi) => `<section class="gweek"><h3>第 ${wi + 1} 週・${escapeHtml(w.topic)}</h3><ul>${all.filter(s => s.w === wi + 1).map(s => `<li><button type="button" data-open="${s.id}" class="${st.done[s.id] ? "done" : ""}${s.date === t ? " today" : ""}"><span class="d">${dLabel(s.date)}</span><span class="t">${escapeHtml(s.kind === "lesson" ? s.title : s.kind === "review" ? "週五總複習" : s.title)}</span><span class="i">${icon(s)}</span></button></li>`).join("")}</ul></section>`).join("")}`);
+  panel.querySelectorAll("[data-open]").forEach(b => b.onclick = () => gOpen(b.dataset.open));
+}
+
+function gNotesView(){
+  const st = gState();
+  gShow(`${gHead()}
+    <h2 class="gtitle">錯誤本</h2>
+    <p class="note" style="margin-top:8px">AI 批改時按「存進錯誤本」的句子都在這裡。有空就遮住右邊，看左邊的錯句自己改改看。</p>
+    ${st.notes.length ? st.notes.map((n, i) => `<div class="gfx"><p class="w" lang="en">✗ ${escapeHtml(n.w)}</p><p class="r" lang="en">✓ ${escapeHtml(n.r)} ${spkBtn(n.r)}</p>${n.why ? `<p class="why">${escapeHtml(n.why)}</p>` : ""}<p class="why" style="font-size:12px">${escapeHtml(n.src || "")}・${dLabel(n.d)}<button class="linkbtn" type="button" data-del="${i}" style="margin-left:10px">刪除</button></p></div>`).join("") : `<p class="empty" style="padding:30px 8px">還沒有錯句。上課時按「AI 幫我批改」，錯的就能存進來。</p>`}`);
+  panel.querySelectorAll("[data-del]").forEach(b => b.onclick = async () => { const s2 = gState(); s2.notes.splice(+b.dataset.del, 1); await gSave(s2); gNotesView(); });
+}
+
 /* ---------- 按鈕與鍵盤 ---------- */
 $("#btnAdd").onclick = openAdd;
 $("#btnBank").onclick = openBank;
+$("#btnGram").onclick = openGrammar;
 $("#btnRefresh").onclick = async () => {
   const b = $("#btnRefresh"); b.classList.remove("spin"); void b.offsetWidth; b.classList.add("spin");
   await importInbox({ quiet: true });
@@ -1468,7 +1847,7 @@ async function checkUpdate(){
   const v = await pageSig();
   if (v && v !== pageSig0){ updateShown = true; toast("App 有新版本", { label: "更新", run: hardReload }); }
 }
-document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible"){ importInbox({ quiet: true }); checkUpdate(); } });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible"){ importInbox({ quiet: true }); checkUpdate(); updateGramDot(); } });
 
 /* ---------- 開始 ---------- */
 main.innerHTML = `<p class="empty loading" style="justify-content:center"><span class="dot"></span>載入中…</p>`;
@@ -1476,7 +1855,8 @@ onAuthStateChanged(auth, user => {
   closeSheet();
   if (!user){ Store.stop(); S.round = []; setSignedIn(false); updateCount(); setProgress(); renderLogin(); return; }
   setSignedIn(true);
-  Store.start(user.uid, async () => { await autoLearnOld(); await importInbox({ quiet: true }); newRound(); });
+  $("#btnGram").hidden = !isOwner();
+  Store.start(user.uid, async () => { await autoLearnOld(); await importInbox({ quiet: true }); newRound(); if (isOwner()) loadGrammar().then(updateGramDot).catch(() => {}); });
   render();
   if (TEST_MODE) toast("測試模式：「隔天」改成「1 分鐘後」");
 });

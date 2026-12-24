@@ -1,0 +1,3614 @@
+{
+ "title": "文法課：12 週生活文法",
+ "perDay": "約 15 分鐘",
+ "plan": "週一～週四：新課｜週五：複習｜週六：U2 歌曲任務｜週日：休息",
+ "defaultStart": "2026-12-28",
+ "weeks": [
+  {
+   "topic": "句子的骨架",
+   "why": "英文每一句話都要有「主詞＋動詞」。你口說最常卡住的就是少了動詞（I with my friends），這週先把地基打穩。",
+   "song": {
+    "t": "Beautiful Day",
+    "n": "歌名是「形容詞＋名詞」，只是一個片語，不是完整的句子。邊看歌詞邊找：哪幾句有完整的「主詞＋動詞」？挑一句傳給我，我幫你拆。"
+   },
+   "L": [
+    {
+     "t": "每一句都要有動詞",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "I",
+         "s"
+        ],
+        [
+         "'m",
+         "v"
+        ],
+        [
+         "here with my friends",
+         "x"
+        ]
+       ]
+      ],
+      "c": "中間那塊 'm（am）不能少，少了句子就斷了"
+     },
+     "pt": [
+      "英文句子最少要有「主詞＋動詞」。",
+      "中文常把動詞省掉（我跟朋友一起），英文不行。",
+      "句子裡沒有其他動詞時，就用 be 動詞（am／is／are）撐起來。"
+     ],
+     "m": {
+      "en": "I'm here with my friends.",
+      "zh": "我跟朋友一起來的。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "We're traveling together.",
+       "zh": "我們一起旅行。"
+      },
+      {
+       "tag": "面試",
+       "en": "I'm a strong communicator.",
+       "zh": "我很會溝通。"
+      },
+      {
+       "tag": "生活",
+       "en": "My English class is on Tuesday.",
+       "zh": "我的英文課在星期二。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I with my friend.",
+       "r": "I'm here with my friends.",
+       "why": "少了動詞 am"
+      },
+      {
+       "w": "Are traveling together.",
+       "r": "We're traveling together.",
+       "why": "少了主詞 we"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我在找工作。",
+       "en": "I'm looking for a job."
+      },
+      {
+       "zh": "我們在曼谷。",
+       "en": "We're in Bangkok."
+      },
+      {
+       "zh": "這個戒指是手工做的。",
+       "en": "This ring is handmade."
+      }
+     ],
+     "mk": "用 I'm 或 We're 說一句你現在的狀態：在哪裡、跟誰、在做什麼。"
+    },
+    {
+     "t": "be 動詞和一般動詞，二選一",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "be 動詞：是、在、狀態",
+       "l": [
+        "I am tired.",
+        "They are my clients."
+       ]
+      },
+      "b": {
+       "h": "一般動詞：做什麼",
+       "l": [
+        "I work in sales.",
+        "They have a provider."
+       ]
+      },
+      "c": "同一個位置只能放一個：不能說 are have"
+     },
+     "pt": [
+      "一個子句只放一個主要動詞：be 動詞（am／is／are）或一般動詞（have、work、like…）二選一。",
+      "說「是什麼、在哪裡、什麼狀態」用 be；說「做什麼」用一般動詞。",
+      "進行式（are going）和被動（is made）是 be＋另一種動詞形式，是固定組合，不算疊在一起。"
+     ],
+     "m": {
+      "en": "They already had a provider.",
+      "zh": "他們已經有合作廠商了。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Most clients already have a vendor.",
+       "zh": "大部分客戶已經有合作廠商。"
+      },
+      {
+       "tag": "旅行",
+       "en": "There are many night markets in Bangkok.",
+       "zh": "曼谷有很多夜市。"
+      },
+      {
+       "tag": "生活",
+       "en": "I go bouldering once a week.",
+       "zh": "我每週攀岩一次。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "they are have their own provider",
+       "r": "they already had a provider",
+       "why": "are 和 have 不能疊在一起"
+      },
+      {
+       "w": "there are have many",
+       "r": "there are many",
+       "why": "there are 後面不加 have"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我有十年的業務經驗。",
+       "en": "I have ten years of sales experience."
+      },
+      {
+       "zh": "他很有耐心。",
+       "en": "He's very patient."
+      },
+      {
+       "zh": "這家咖啡店有套餐。",
+       "en": "This café has combos."
+      }
+     ],
+     "mk": "寫兩句關於你自己的話：一句用 be 動詞（I am…），一句用一般動詞（I like… 或 I have…）。"
+    },
+    {
+     "t": "主詞和動詞要搭配：一個還是很多",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "The company",
+         "s"
+        ],
+        [
+         "has",
+         "v"
+        ]
+       ],
+       [
+        [
+         "People",
+         "s"
+        ],
+        [
+         "are",
+         "v"
+        ]
+       ],
+       [
+        [
+         "The food",
+         "s"
+        ],
+        [
+         "is",
+         "v"
+        ]
+       ]
+      ],
+      "c": "一個（單數）→ is／has；很多（複數）→ are／have"
+     },
+     "pt": [
+      "主詞是一個（he、she、it、the company）→ is／has，一般動詞加 s。",
+      "主詞是很多（they、people、clients）→ are／have，動詞不加 s。",
+      "people 本身就是複數；food、information 當成一整個，用 is。"
+     ],
+     "m": {
+      "en": "Your company has a sales position.",
+      "zh": "貴公司有一個業務職缺。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "My clients are mostly small businesses.",
+       "zh": "我的客戶大多是小公司。"
+      },
+      {
+       "tag": "旅行",
+       "en": "The food here is amazing.",
+       "zh": "這裡的食物超讚。"
+      },
+      {
+       "tag": "生活",
+       "en": "People are really friendly in Thailand.",
+       "zh": "泰國人很友善。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "your company have",
+       "r": "your company has",
+       "why": "公司是一個，用 has"
+      },
+      {
+       "w": "people is…",
+       "r": "people are…",
+       "why": "people 是複數"
+      },
+      {
+       "w": "the food are great",
+       "r": "the food is great",
+       "why": "food 當一整個，用 is"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "這個 App 幫我學單字。",
+       "en": "This app helps me learn words."
+      },
+      {
+       "zh": "我的朋友們都很興奮。",
+       "en": "My friends are really excited."
+      },
+      {
+       "zh": "這份資料很有用。",
+       "en": "This information is useful."
+      }
+     ],
+     "mk": "用 People are… 和 My … is… 各造一句，描述你最近去的地方或認識的人。"
+    },
+    {
+     "t": "There is／There are：「某處有…」",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "There",
+         "x"
+        ],
+        [
+         "are",
+         "v"
+        ],
+        [
+         "a lot of opportunities",
+         "s"
+        ],
+        [
+         "in AI",
+         "x"
+        ]
+       ]
+      ],
+      "c": "There＋be＋東西：表示「某個地方有…」"
+     },
+     "pt": [
+      "中文的「某處有…」，英文用 There is／There are，不要用 have。",
+      "後面的東西是一個用 is，很多個用 are。",
+      "There are 後面直接接名詞，不要再加 have。"
+     ],
+     "m": {
+      "en": "There are a lot of opportunities in AI.",
+      "zh": "AI 領域有很多機會。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "There's a big need for data security.",
+       "zh": "資料安全的需求很大。"
+      },
+      {
+       "tag": "旅行",
+       "en": "There's a night market near our hotel.",
+       "zh": "我們飯店附近有夜市。"
+      },
+      {
+       "tag": "生活",
+       "en": "There's a climbing gym near my home.",
+       "zh": "我家附近有攀岩館。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "They have a lot of opportunity",
+       "r": "There are a lot of opportunities",
+       "why": "表示「有」用 There are；opportunity 要加 s"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "菜單上有海鮮嗎？",
+       "en": "Is there any seafood on the menu?"
+      },
+      {
+       "zh": "附近有便利商店。",
+       "en": "There's a convenience store nearby."
+      },
+      {
+       "zh": "這份工作有很多挑戰。",
+       "en": "There are a lot of challenges in this job."
+      }
+     ],
+     "mk": "用 There is 或 There are 介紹你家附近、或曼谷的一個地方。"
+    }
+   ]
+  },
+  {
+   "topic": "現在式 vs 進行式",
+   "why": "講「平常、習慣」用現在式，講「現在正在、最近這陣子」用進行式。面試講工作方法、旅行講行程都靠這兩個。",
+   "song": {
+    "t": "One",
+    "n": "這首歌很多句子用現在式講「事實和感受」。邊看歌詞，找一句現在簡單式、一句進行式（如果有的話）傳給我。"
+   },
+   "L": [
+    {
+     "t": "現在簡單式：習慣、事實、平常的做法",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "repeat",
+        "a": -0.9,
+        "b": 0.9,
+        "l": "每天、每週、平常都這樣"
+       }
+      ],
+      "c": "一直重複發生的事：過去這樣、現在這樣、以後也這樣"
+     },
+     "pt": [
+      "講「平常、習慣、一直是這樣」用現在簡單式。",
+      "常搭配 always、usually、every day、once a week。",
+      "面試講「我平常怎麼做事」也用現在式，不是過去式。"
+     ],
+     "m": {
+      "en": "First, I listen. Then I find the real problem.",
+      "zh": "我會先聽，再找出真正的問題。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I always listen first, then I find a solution.",
+       "zh": "我總是先聽，再找解決方法。"
+      },
+      {
+       "tag": "生活",
+       "en": "I go to the gym three times a week.",
+       "zh": "我一週去健身房三次。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Locals usually eat at night markets.",
+       "zh": "當地人通常在夜市吃飯。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "First, I listened. I found a real problem.",
+       "r": "First, I listen. I find the real problem.",
+       "why": "講平常的做法用現在式"
+      },
+      {
+       "w": "I preferred mild coffee.",
+       "r": "I prefer mild coffee.",
+       "why": "平常的喜好用現在式"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我每天早上看英文影片。",
+       "en": "I watch English videos every morning."
+      },
+      {
+       "zh": "我通常先聽客戶說。",
+       "en": "I usually listen to my clients first."
+      },
+      {
+       "zh": "Taki 在市集賣銀飾。",
+       "en": "Taki sells silver jewelry at markets."
+      }
+     ],
+     "mk": "說一件你每週固定會做的事（攀岩、健身、上英文課…），用 every week 或 once a week。"
+    },
+    {
+     "t": "he／she／it 當主詞，動詞加 s",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "It",
+         "s"
+        ],
+        [
+         "helps",
+         "v"
+        ],
+        [
+         "me",
+         "o"
+        ]
+       ],
+       [
+        [
+         "He",
+         "s"
+        ],
+        [
+         "sells",
+         "v"
+        ],
+        [
+         "silver jewelry",
+         "o"
+        ]
+       ]
+      ],
+      "c": "主詞是一個人或一個東西 → 現在式動詞加 s"
+     },
+     "pt": [
+      "主詞是 he、she、it，或一個人、一件東西時，現在式動詞要加 s（help → helps）。",
+      "have 變 has、do 變 does、go 變 goes。",
+      "否定和問句用 doesn't／Does，後面的動詞就不再加 s。"
+     ],
+     "m": {
+      "en": "The app helps me learn English words.",
+      "zh": "這個 App 幫我學英文單字。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "This job fits me well.",
+       "zh": "這份工作很適合我。"
+      },
+      {
+       "tag": "旅行",
+       "en": "The BTS stops at Asok.",
+       "zh": "捷運有停 Asok 站。"
+      },
+      {
+       "tag": "生活",
+       "en": "My friend loves spicy food.",
+       "zh": "我朋友超愛吃辣。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "He helped me（講 App）",
+       "r": "It helps me",
+       "why": "App 用 it；平常的功能用現在式 helps"
+      },
+      {
+       "w": "what's fit me",
+       "r": "what fits me",
+       "why": "what 當主詞，fit 要加 s"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "這份工作需要很多溝通。",
+       "en": "This job needs a lot of communication."
+      },
+      {
+       "zh": "Taki 自己設計戒指嗎？",
+       "en": "Does Taki design the rings himself?"
+      },
+      {
+       "zh": "這家公司不鼓勵加班。",
+       "en": "This company doesn't encourage overtime."
+      }
+     ],
+     "mk": "用 He、She 或 It 開頭，介紹一個你認識的人，或一樣你常用的東西（例如 Claude、你的 App）。"
+    },
+    {
+     "t": "現在進行式：正在、最近這陣子",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "band",
+        "a": -0.25,
+        "b": 0.25,
+        "l": "正在進行中"
+       }
+      ],
+      "c": "現在這一刻、或這一陣子正在做（還沒結束）"
+     },
+     "pt": [
+      "be（am／is／are）＋動詞 ing：正在做、這陣子在做。",
+      "常搭配 now、right now、these days、this month。",
+      "like、know、want、need 這種「狀態」動詞，通常不用進行式。"
+     ],
+     "m": {
+      "en": "I'm looking for a job right now.",
+      "zh": "我現在正在找工作。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I'm learning more about cybersecurity these days.",
+       "zh": "我最近在多了解資安。"
+      },
+      {
+       "tag": "旅行",
+       "en": "We're traveling together.",
+       "zh": "我們正在一起旅行。"
+      },
+      {
+       "tag": "生活",
+       "en": "I'm practicing English with an AI tutor these days.",
+       "zh": "我最近在跟 AI 老師練英文。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I'm searching job",
+       "r": "I'm looking for a job.",
+       "why": "找工作是 look for a job"
+      },
+      {
+       "w": "I don't eat, I don't have any medications.",
+       "r": "I'm not taking any medications right now.",
+       "why": "「目前在吃藥」用進行式 be taking"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我最近在學文法。",
+       "en": "I'm learning grammar these days."
+      },
+      {
+       "zh": "外面正在下雨。",
+       "en": "It's raining outside."
+      },
+      {
+       "zh": "他們正在等我們。",
+       "en": "They're waiting for us."
+      }
+     ],
+     "mk": "用 I'm …ing these days 說你最近在忙什麼。"
+    },
+    {
+     "t": "進行式也能講「排好的行程」",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "dot",
+        "x": 0.55,
+        "l": "已經排好的行程",
+        "f": 1
+       }
+      ],
+      "c": "已經訂好、約好的未來，用 be＋ing 來說"
+     },
+     "pt": [
+      "已經決定、安排好的事（訂了機票、約好時間），可以用 be＋ing 講未來。",
+      "通常會加上未來的時間：tomorrow、next week、on Saturday。",
+      "plan to 後面一定要接動詞：plan to go，不是 plan to the zoo。"
+     ],
+     "m": {
+      "en": "We're staying in Bangkok for five days.",
+      "zh": "我們要在曼谷待五天。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "We're going to the zoo tomorrow.",
+       "zh": "我們明天要去動物園。"
+      },
+      {
+       "tag": "面試",
+       "en": "I'm meeting another company on Friday.",
+       "zh": "我星期五要跟另一家公司面談。"
+      },
+      {
+       "tag": "生活",
+       "en": "I'm having dinner with my classmates on Saturday.",
+       "zh": "我星期六要跟同學吃飯。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "We stay here about five days.",
+       "r": "We're staying for about five days.",
+       "why": "講排好的行程用 be＋ing"
+      },
+      {
+       "w": "We plan to the zoo.",
+       "r": "We're planning to go to the zoo.",
+       "why": "plan to 後面要接動詞"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我下週要去清邁。",
+       "en": "I'm going to Chiang Mai next week."
+      },
+      {
+       "zh": "我們明天中午退房。",
+       "en": "We're checking out at noon tomorrow."
+      },
+      {
+       "zh": "我星期四要面試。",
+       "en": "I'm having an interview on Thursday."
+      }
+     ],
+     "mk": "說一個你已經排好的行程（下週、這個月），用 I'm …ing＋時間。"
+    }
+   ]
+  },
+  {
+   "topic": "過去式 vs 現在完成式",
+   "why": "這是台灣人最常搞混的一組。面試講經歷、旅行講「上次來是什麼時候」都一定會用到。",
+   "song": {
+    "t": "I Still Haven't Found What I'm Looking For",
+    "n": "歌名本身就是現在完成式：haven't found＝「到現在都還沒找到」，still 強調「一直到現在」。後半 what I'm looking for 是第 8 週會學的句型。邊聽邊找：歌裡還有哪些 have／has＋過去分詞？"
+   },
+   "L": [
+    {
+     "t": "過去式：已經結束的事",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "dot",
+        "x": -0.6,
+        "l": "發生了，也結束了"
+       }
+      ],
+      "c": "發生在過去、已經結束，跟「現在」沒有連在一起"
+     },
+     "pt": [
+      "事情在過去發生、而且已經結束，用過去式。",
+      "常有明確的過去時間：yesterday、last year、ten years ago、at Kyocera。",
+      "be 動詞的過去式：I／he／she／it → was；you／we／they → were。"
+     ],
+     "m": {
+      "en": "The flight was good.",
+      "zh": "飛機坐得很順。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "The last time I was in Thailand was about ten years ago.",
+       "zh": "我上次來泰國大約是十年前。"
+      },
+      {
+       "tag": "面試",
+       "en": "At Kyocera, we rented printers to business clients.",
+       "zh": "在京瓷，我們把印表機租給企業客戶。"
+      },
+      {
+       "tag": "生活",
+       "en": "I did pretty well on the test.",
+       "zh": "我考試考得不錯。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I think the flight is good.",
+       "r": "The flight was good.",
+       "why": "飛行已經結束，用 was"
+      },
+      {
+       "w": "At first it's weird",
+       "r": "At first it was weird",
+       "why": "講當時的感覺用過去式"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我去年在做木工。",
+       "en": "I worked in woodworking last year."
+      },
+      {
+       "zh": "那間飯店很乾淨。",
+       "en": "The hotel was really clean."
+      },
+      {
+       "zh": "我們昨天去了水門寺。",
+       "en": "We went to Wat Paknam yesterday."
+      }
+     ],
+     "mk": "用過去式說一件你在泰國旅行時發生的事：吃了什麼、去了哪裡。"
+    },
+    {
+     "t": "常用的不規則過去式",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "規則：加 ed",
+       "l": [
+        "work → worked",
+        "rent → rented",
+        "listen → listened"
+       ]
+      },
+      "b": {
+       "h": "不規則：要背",
+       "l": [
+        "become → became",
+        "build → built",
+        "teach → taught",
+        "find → found"
+       ]
+      },
+      "c": "面試最常用的幾個動詞，偏偏都是不規則的"
+     },
+     "pt": [
+      "大部分動詞的過去式加 ed，但最常用的動詞很多是不規則的。",
+      "面試最常用：became、built、taught、found、got、made、took、went、had。",
+      "發音：ed 接在 t、d 後面唸 /ɪd/（rented、needed）。"
+     ],
+     "m": {
+      "en": "I became one of the top salespeople.",
+      "zh": "我成為頂尖業務之一。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I built an app with AI.",
+       "zh": "我用 AI 做了一個 App。"
+      },
+      {
+       "tag": "面試",
+       "en": "Every job taught me something.",
+       "zh": "每份工作都教了我一些東西。"
+      },
+      {
+       "tag": "旅行",
+       "en": "We took a taxi to the hotel.",
+       "zh": "我們搭計程車去飯店。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I become a apprentice.",
+       "r": "I became an apprentice.",
+       "why": "過去式 became；母音開頭用 an"
+      },
+      {
+       "w": "I build an app",
+       "r": "I built an app",
+       "why": "過去的事用 built"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我在曼谷買了一個銀戒指。",
+       "en": "I bought a silver ring in Bangkok."
+      },
+      {
+       "zh": "他教我怎麼殺價。",
+       "en": "He taught me how to bargain."
+      },
+      {
+       "zh": "我找到一家很棒的咖啡店。",
+       "en": "I found a great coffee shop."
+      }
+     ],
+     "mk": "用 became、built、found 其中兩個，說說你過去的工作經驗。"
+    },
+    {
+     "t": "現在完成式：從過去一直到現在",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "arc",
+        "a": -0.75,
+        "b": 0,
+        "l": "一直延續到現在"
+       }
+      ],
+      "c": "從過去開始，到現在都還算數"
+     },
+     "pt": [
+      "have／has＋過去分詞：從過去延續到現在，或過去的經驗到現在還算數。",
+      "for＋一段時間（for ten years）；since＋起點（since 2016）。",
+      "縮寫：I have → I've，she has → she's。"
+     ],
+     "m": {
+      "en": "I've been in sales for about ten years.",
+      "zh": "我做業務大約十年了。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I've worked in different industries.",
+       "zh": "我待過不同的產業。"
+      },
+      {
+       "tag": "旅行",
+       "en": "I've tried it once in Chiang Mai.",
+       "zh": "我在清邁試過一次。"
+      },
+      {
+       "tag": "生活",
+       "en": "I've learned a lot of new words this month.",
+       "zh": "這個月我學了很多新單字。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I've been sales about 10 years",
+       "r": "I've been in sales for about 10 years",
+       "why": "in sales 和 for 10 years 是固定搭配"
+      },
+      {
+       "w": "I work in sales about 10 years",
+       "r": "I've worked in sales for about 10 years",
+       "why": "延續到現在用完成式"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我學英文學很多年了。",
+       "en": "I've studied English for many years."
+      },
+      {
+       "zh": "你去過台灣嗎？",
+       "en": "Have you ever been to Taiwan?"
+      },
+      {
+       "zh": "我還沒決定。",
+       "en": "I haven't decided yet."
+      }
+     ],
+     "mk": "用 I've … for … 說一件你持續到現在的事（攀岩、健身、學英文）。"
+    },
+    {
+     "t": "過去式還是完成式？看有沒有「過去的時間點」",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "dot",
+        "x": -0.65,
+        "l": "過去式：去年"
+       },
+       {
+        "t": "arc",
+        "a": -0.4,
+        "b": 0,
+        "l": "完成式：到現在"
+       }
+      ],
+      "c": "有明確的過去時間 → 過去式；講「到現在為止」→ 完成式"
+     },
+     "pt": [
+      "有明確的過去時間（yesterday、in 2023、ten years ago）→ 一定用過去式。",
+      "沒說什麼時候、重點是「到現在為止的經驗」→ 完成式（ever、never、already、yet、so far）。",
+      "講「上一次」：The last time I was… was…，兩個都用過去式。"
+     ],
+     "m": {
+      "en": "I worked at Kyocera for two years. I've been in sales for ten years.",
+      "zh": "我在京瓷待過兩年（已經離開）。我做業務十年了（到現在）。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "The last time I was in Thailand was ten years ago.",
+       "zh": "我上次來泰國是十年前。"
+      },
+      {
+       "tag": "面試",
+       "en": "I've never worked in AI, but I use it every day.",
+       "zh": "我沒在 AI 產業工作過，但我每天都在用。"
+      },
+      {
+       "tag": "生活",
+       "en": "I went bouldering yesterday.",
+       "zh": "我昨天去攀岩。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "The last time I've been Thailand is about ten years ago.",
+       "r": "The last time I was in Thailand was about ten years ago.",
+       "why": "有 ago 就用過去式"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我去年去了曼谷。",
+       "en": "I went to Bangkok last year."
+      },
+      {
+       "zh": "我去過曼谷兩次。",
+       "en": "I've been to Bangkok twice."
+      },
+      {
+       "zh": "到目前為止，我完成了三週的文法課。",
+       "en": "So far, I've finished three weeks of grammar lessons."
+      }
+     ],
+     "mk": "各造一句：用過去式講「上次去泰國」，用完成式講「我去過泰國幾次」。"
+    }
+   ]
+  },
+  {
+   "topic": "未來與助動詞",
+   "why": "講計畫、做承諾、有禮貌地請別人幫忙，都靠這週的句型。點餐、問路、面試結尾都超常用。",
+   "song": {
+    "t": "I Will Follow",
+    "n": "歌名就是 will＋動詞原形：「我會跟隨」，表示決心和承諾。邊聽邊找：歌裡 will 出現在哪裡？後面接的動詞有沒有加 s？"
+   },
+   "L": [
+    {
+     "t": "will：說話當下決定、答應別人",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "dot",
+        "x": 0.5,
+        "l": "當下才決定的事",
+        "f": 1
+       }
+      ],
+      "c": "說話的這一刻才決定，或答應別人"
+     },
+     "pt": [
+      "will＋動詞原形：說話當下才決定的事，或答應別人。",
+      "點餐、買東西時說 I'll take… 或 I'll go with…。",
+      "I will 口語幾乎都縮成 I'll。"
+     ],
+     "m": {
+      "en": "I'll come back later.",
+      "zh": "我等一下再來。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "I'll go with the combo.",
+       "zh": "我選套餐。"
+      },
+      {
+       "tag": "旅行",
+       "en": "I'll take both.",
+       "zh": "兩個我都要。"
+      },
+      {
+       "tag": "面試",
+       "en": "I'll send you my resume today.",
+       "zh": "我今天會把履歷寄給您。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I come back later.",
+       "r": "I'll come back later.",
+       "why": "當下決定的事用 I'll"
+      },
+      {
+       "w": "Do me for a set.",
+       "r": "I'll go with the combo.",
+       "why": "點餐說 I'll go with…"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我來付錢。",
+       "en": "I'll pay."
+      },
+      {
+       "zh": "我明天回覆你。",
+       "en": "I'll get back to you tomorrow."
+      },
+      {
+       "zh": "好，我試試看。",
+       "en": "OK, I'll give it a try."
+      }
+     ],
+     "mk": "想像在曼谷市場買衣服，用 I'll… 說兩句：一句決定買，一句說等一下再來。"
+    },
+    {
+     "t": "be going to：之前就打算好的計畫",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "will：說話當下才決定",
+       "l": [
+        "It's raining. I'll take a taxi."
+       ]
+      },
+      "b": {
+       "h": "be going to：之前就打算好",
+       "l": [
+        "I'm going to apply for AI sales jobs."
+       ]
+      },
+      "c": "同樣是未來，差在「什麼時候決定的」"
+     },
+     "pt": [
+      "be going to＋動詞原形：之前就有的打算、計畫。",
+      "口語常唸成 gonna（I'm gonna…），寫的時候用 going to。",
+      "看到明顯的跡象，也用 be going to：It's going to rain."
+     ],
+     "m": {
+      "en": "I'm going to apply for AI sales jobs next month.",
+      "zh": "我下個月打算應徵 AI 業務的工作。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I'm going to focus on B2B sales.",
+       "zh": "我打算專注在 B2B 業務。"
+      },
+      {
+       "tag": "旅行",
+       "en": "We're going to visit Chiang Mai next time.",
+       "zh": "我們下次打算去清邁。"
+      },
+      {
+       "tag": "生活",
+       "en": "I'm going to update my resume this weekend.",
+       "zh": "我這週末打算更新履歷。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "我打算每天練文法 15 分鐘。",
+       "en": "I'm going to practice grammar for 15 minutes every day."
+      },
+      {
+       "zh": "看那些雲，要下雨了。",
+       "en": "Look at those clouds. It's going to rain."
+      },
+      {
+       "zh": "你考完試打算做什麼？",
+       "en": "What are you going to do after the test?"
+      }
+     ],
+     "mk": "用 I'm going to… 說說你接下來三個月的計畫。"
+    },
+    {
+     "t": "can／should／might：能力、建議、可能",
+     "dg": {
+      "k": "scale",
+      "items": [
+       [
+        "will",
+        95,
+        "一定會"
+       ],
+       [
+        "should",
+        75,
+        "應該會"
+       ],
+       [
+        "might／may",
+        45,
+        "可能"
+       ],
+       [
+        "might not",
+        20,
+        "可能不會"
+       ]
+      ],
+      "lo": "不太確定",
+      "hi": "很確定",
+      "c": "這些字放在動詞前面，表示「有多確定」"
+     },
+     "pt": [
+      "這些助動詞後面一律接動詞原形：might be、can handle，不加 to、不加 s。",
+      "can＝能力；should＝建議；might／may＝可能（大約一半一半）。",
+      "否定：can't、shouldn't、might not（not 放在 might 後面）。"
+     ],
+     "m": {
+      "en": "My score might not be very high, but I did my best.",
+      "zh": "我的分數可能不會很高，但我盡力了。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "I can't handle really spicy food.",
+       "zh": "我不太能吃很辣。"
+      },
+      {
+       "tag": "面試",
+       "en": "I can learn new things quickly.",
+       "zh": "我學新東西很快。"
+      },
+      {
+       "tag": "生活",
+       "en": "You should try stinky tofu.",
+       "zh": "你應該試試臭豆腐。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "My score not might very high",
+       "r": "My score might not be very high",
+       "why": "not 放在 might 後面，還要加 be"
+      },
+      {
+       "w": "One of us may have seafood allergen.",
+       "r": "One of us might have a seafood allergy.",
+       "why": "過敏是 allergy"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我可能會晚一點到。",
+       "en": "I might be a little late."
+      },
+      {
+       "zh": "你應該帶把傘。",
+       "en": "You should bring an umbrella."
+      },
+      {
+       "zh": "我會說一點泰文。",
+       "en": "I can speak a little Thai."
+      }
+     ],
+     "mk": "用 might 和 should 各造一句，講你的求職或旅行計畫。"
+    },
+    {
+     "t": "有禮貌地請求：Could you…／I'd like…",
+     "dg": {
+      "k": "scale",
+      "items": [
+       [
+        "Give me…",
+        10,
+        "太直接"
+       ],
+       [
+        "Can I have…?",
+        50,
+        "普通"
+       ],
+       [
+        "Could I have…?",
+        75,
+        "有禮貌"
+       ],
+       [
+        "I'd like…, please.",
+        85,
+        "很有禮貌"
+       ]
+      ],
+      "lo": "很直接",
+      "hi": "很有禮貌",
+      "c": "句尾加 please，客氣再加分"
+     },
+     "pt": [
+      "請別人幫忙：Could you…? 比 Can you…? 更客氣。",
+      "要東西：Could I have…? 或 I'd like…（I'd like＝I would like）。",
+      "句尾加 please，語氣會更好。"
+     ],
+     "m": {
+      "en": "Hi, I'd like to check in. I have a reservation.",
+      "zh": "您好，我要辦入住，我有訂房。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Could you say that again, please?",
+       "zh": "可以請您再說一次嗎？"
+      },
+      {
+       "tag": "旅行",
+       "en": "Could I have an Americano?",
+       "zh": "可以給我一杯美式嗎？"
+      },
+      {
+       "tag": "面試",
+       "en": "I'd like to learn more about your team.",
+       "zh": "我想多了解你們的團隊。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "Could you pronounce again?",
+       "r": "Could you say that again?",
+       "why": "請人再說一次用 say that again"
+      },
+      {
+       "w": "Yes, I'm checking today.",
+       "r": "I'd like to check in.",
+       "why": "入住是 check in"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "可以給我看菜單嗎？",
+       "en": "Could I see the menu, please?"
+      },
+      {
+       "zh": "我想要靠窗的位子。",
+       "en": "I'd like a table by the window."
+      },
+      {
+       "zh": "可以請你跳錶嗎？",
+       "en": "Could you use the meter, please?"
+      }
+     ],
+     "mk": "你在曼谷的飯店櫃台，用 Could you… 和 I'd like… 各說一句。"
+    }
+   ]
+  },
+  {
+   "topic": "to V 和 V-ing",
+   "why": "動詞後面接 to 還是 ing，是多益 Part 5 超常考的題型，也是口說最容易卡住的地方。",
+   "song": {
+    "t": "Running to Stand Still",
+    "n": "歌名有兩個重點：Running 是 V-ing，to stand still 是表示「為了…」的 to＋動詞。意思是「拚命地跑，只為了站在原地」。邊聽邊找：歌裡還有哪些 to＋動詞、哪些 V-ing？"
+   },
+   "L": [
+    {
+     "t": "want／plan／need＋to V",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "to V：往前、還沒做到",
+       "l": [
+        "want to",
+        "plan to",
+        "need to",
+        "decide to",
+        "hope to"
+       ]
+      },
+      "b": {
+       "h": "例句",
+       "l": [
+        "I want to go back to office work.",
+        "We're planning to go to the zoo."
+       ]
+      },
+      "c": "to 後面一定是動詞原形"
+     },
+     "pt": [
+      "want、plan、need、decide、hope、would like 後面接 to＋動詞原形。",
+      "to V 帶有「往未來、還沒做到」的感覺。",
+      "plan to 後面一定要有動詞：plan to go，不是 plan to the zoo。"
+     ],
+     "m": {
+      "en": "I want to go back to office work.",
+      "zh": "我想回去做辦公室的工作。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I decided to try something new.",
+       "zh": "我決定嘗試新的東西。"
+      },
+      {
+       "tag": "旅行",
+       "en": "We need to check out by noon.",
+       "zh": "我們中午前要退房。"
+      },
+      {
+       "tag": "生活",
+       "en": "I hope to get over 700 on the TOEIC.",
+       "zh": "我希望多益考到 700 分以上。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "Now I want to back to the office.",
+       "r": "I want to go back to office work.",
+       "why": "to 後面要有動詞 go"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我想多學一點 AI。",
+       "en": "I want to learn more about AI."
+      },
+      {
+       "zh": "我們決定搭計程車。",
+       "en": "We decided to take a taxi."
+      },
+      {
+       "zh": "我需要更新履歷。",
+       "en": "I need to update my resume."
+      }
+     ],
+     "mk": "用 I want to… 和 I need to… 說說你這個月的目標。"
+    },
+    {
+     "t": "enjoy／keep＋V-ing，have trouble＋V-ing",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "V-ing：這件事本身、已經在做",
+       "l": [
+        "enjoy",
+        "finish",
+        "keep",
+        "mind",
+        "have trouble"
+       ]
+      },
+      "b": {
+       "h": "例句",
+       "l": [
+        "I enjoy talking to clients.",
+        "I have trouble sleeping."
+       ]
+      },
+      "c": ""
+     },
+     "pt": [
+      "enjoy、finish、keep、mind、avoid 後面接 V-ing。",
+      "have trouble＋V-ing：做某件事有困難。",
+      "like、love、start 後面接 to V 或 V-ing 都可以。"
+     ],
+     "m": {
+      "en": "I have trouble sleeping.",
+      "zh": "我睡不好。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I enjoy talking to clients.",
+       "zh": "我喜歡跟客戶聊天。"
+      },
+      {
+       "tag": "生活",
+       "en": "I keep practicing English every day.",
+       "zh": "我每天持續練英文。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Do you mind taking a photo for us?",
+       "zh": "可以幫我們拍張照嗎？"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I have a bad sleeping.",
+       "r": "I have trouble sleeping.",
+       "why": "have trouble＋V-ing 是固定說法"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我喜歡攀岩。",
+       "en": "I enjoy bouldering."
+      },
+      {
+       "zh": "我上週寫完履歷了。",
+       "en": "I finished writing my resume last week."
+      },
+      {
+       "zh": "我記英文單字有困難。",
+       "en": "I have trouble remembering English words."
+      }
+     ],
+     "mk": "用 I enjoy… 和 I have trouble… 各說一句關於學英文的事。"
+    },
+    {
+     "t": "介系詞後面的動詞要加 ing",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "Thanks for",
+         "x"
+        ],
+        [
+         "having",
+         "v"
+        ],
+        [
+         "me",
+         "o"
+        ]
+       ],
+       [
+        [
+         "I'm good at",
+         "x"
+        ],
+        [
+         "building",
+         "v"
+        ],
+        [
+         "relationships",
+         "o"
+        ]
+       ]
+      ],
+      "c": "for、at、about、before、after 這些介系詞後面，動詞要用 ing"
+     },
+     "pt": [
+      "介系詞後面如果接動詞，一律用 V-ing。",
+      "面試常用：Thanks for having me. I'm good at listening. I'm interested in learning…",
+      "before／after 後面也常接 V-ing：before signing a contract。"
+     ],
+     "m": {
+      "en": "Thanks for having me.",
+      "zh": "謝謝你們邀請我來（面試）。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I'm good at building relationships with clients.",
+       "zh": "我很會跟客戶建立關係。"
+      },
+      {
+       "tag": "面試",
+       "en": "I'm interested in learning about cybersecurity.",
+       "zh": "我對學資安很有興趣。"
+      },
+      {
+       "tag": "旅行",
+       "en": "How about trying some street food?",
+       "zh": "要不要試試路邊小吃？"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "我很擅長傾聽。",
+       "en": "I'm good at listening."
+      },
+      {
+       "zh": "吃飯前請先洗手。",
+       "en": "Please wash your hands before eating."
+      },
+      {
+       "zh": "謝謝你幫我。",
+       "en": "Thanks for helping me."
+      }
+     ],
+     "mk": "用 I'm good at …ing 說一個你做業務的長處。"
+    },
+    {
+     "t": "名詞＋to V：「可以拿來做…的」",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "places",
+         "o"
+        ],
+        [
+         "to visit",
+         "v"
+        ]
+       ],
+       [
+        [
+         "someone",
+         "o"
+        ],
+        [
+         "to talk to",
+         "v"
+        ]
+       ]
+      ],
+      "c": "名詞後面加 to V，說明它是「拿來做什麼的」"
+     },
+     "pt": [
+      "名詞＋to V：說明這個人、這個東西是「拿來做什麼的」。",
+      "places to visit（可以去的地方）、something to eat（吃的東西）。",
+      "to V 後面如果有介系詞要留著：someone to talk to。"
+     ],
+     "m": {
+      "en": "Do you have any recommendations, like food or places to visit?",
+      "zh": "有推薦的嗎？像是吃的，或可以去的地方？"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Is there anything to eat near here?",
+       "zh": "這附近有吃的嗎？"
+      },
+      {
+       "tag": "生活",
+       "en": "I need someone to practice English with.",
+       "zh": "我需要一個人陪我練英文。"
+      },
+      {
+       "tag": "面試",
+       "en": "I have a lot to learn about AI.",
+       "zh": "關於 AI 我還有很多要學。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "Like food or visit a place to go?",
+       "r": "Like food or places to visit?",
+       "why": "直接用「名詞＋to V」：places to visit"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我沒什麼時間休息。",
+       "en": "I don't have much time to rest."
+      },
+      {
+       "zh": "曼谷有很多可以逛的地方。",
+       "en": "There are a lot of places to explore in Bangkok."
+      },
+      {
+       "zh": "我需要找個人聊聊。",
+       "en": "I need someone to talk to."
+      }
+     ],
+     "mk": "用 places to… 或 something to… 推薦台灣一個地方給外國朋友。"
+    }
+   ]
+  },
+  {
+   "topic": "被動語態",
+   "why": "想強調「東西被怎樣」而不是「誰做的」時用被動。產品介紹、商業英文、面試講被升職、被獎勵都會用到。",
+   "song": {
+    "t": "Stuck in a Moment You Can't Get Out Of",
+    "n": "stuck 是過去分詞，意思是「被困住的」，用法跟被動一樣是 be＋過去分詞（I'm stuck）。後半 a moment you can't get out of 是第 8 週的關係子句，介系詞 of 放在最後面。"
+   },
+   "L": [
+    {
+     "t": "被動：be＋過去分詞",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "Karen artisans",
+         "s"
+        ],
+        [
+         "make",
+         "v"
+        ],
+        [
+         "this ring",
+         "o"
+        ]
+       ],
+       [
+        [
+         "This ring",
+         "o"
+        ],
+        [
+         "is made",
+         "v"
+        ],
+        [
+         "by Karen artisans",
+         "x"
+        ]
+       ]
+      ],
+      "c": "受詞搬到前面當主詞，動詞變成 be＋過去分詞"
+     },
+     "pt": [
+      "被動＝be 動詞＋過去分詞：is made、are sold。",
+      "重點放在「東西」時用被動，誰做的不重要就可以不說。",
+      "要說是誰做的，用 by＋人。"
+     ],
+     "m": {
+      "en": "This ring is made by a traditional tribe called the Karen.",
+      "zh": "這個戒指是一個叫克倫族的傳統部落做的。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Is breakfast included?",
+       "zh": "有含早餐嗎？"
+      },
+      {
+       "tag": "面試",
+       "en": "Our printers are leased to business clients.",
+       "zh": "我們的印表機是租給企業客戶的。"
+      },
+      {
+       "tag": "生活",
+       "en": "English is spoken all over the world.",
+       "zh": "全世界都有人說英文。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "This ring is being made by the traditional tribe at Bangkok.",
+       "r": "This ring is made by a traditional tribe in Bangkok.",
+       "why": "「由…製作」用 is made by；城市前用 in"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "這道菜是用椰奶做的。",
+       "en": "This dish is made with coconut milk."
+      },
+      {
+       "zh": "這裡可以刷卡。",
+       "en": "Credit cards are accepted here."
+      },
+      {
+       "zh": "早餐七點開始供應。",
+       "en": "Breakfast is served at seven."
+      }
+     ],
+     "mk": "用 is made by 或 is made with 介紹一樣你身上的東西。"
+    },
+    {
+     "t": "過去的被動：was／were＋過去分詞",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "dot",
+        "x": -0.55,
+        "l": "被獎勵了"
+       }
+      ],
+      "c": "過去發生的被動：was／were＋過去分詞"
+     },
+     "pt": [
+      "過去的被動：was／were＋過去分詞。",
+      "面試講「被升職、被獎勵、被選上」都用這個：was promoted、was rewarded。",
+      "rewarded with＋獎品；promoted to＋職位。"
+     ],
+     "m": {
+      "en": "I was rewarded with a trip to Japan.",
+      "zh": "我被獎勵一趟日本旅遊。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I was promoted to deputy sales manager.",
+       "zh": "我被升為業務副課長。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Our flight was delayed for an hour.",
+       "zh": "我們的班機延誤了一小時。"
+      },
+      {
+       "tag": "生活",
+       "en": "The app was built in just a few weeks.",
+       "zh": "這個 App 只花幾週就做好了。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I rewarded a trip",
+       "r": "I was rewarded with a trip",
+       "why": "被獎勵：was rewarded＋with"
+      },
+      {
+       "w": "I was rewarded to the Osaka",
+       "r": "I was rewarded with a trip to Osaka",
+       "why": "獎品前面用 with"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我們的訂單昨天寄出了。",
+       "en": "Our order was shipped yesterday."
+      },
+      {
+       "zh": "這個問題很快就解決了。",
+       "en": "The problem was solved quickly."
+      },
+      {
+       "zh": "我被邀請去面試。",
+       "en": "I was invited to an interview."
+      }
+     ],
+     "mk": "用 I was …ed 說一件你在工作上被肯定的事。"
+    },
+    {
+     "t": "未來被動、正在被處理",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "It",
+         "s"
+        ],
+        [
+         "will be sent",
+         "v"
+        ],
+        [
+         "tomorrow",
+         "x"
+        ]
+       ],
+       [
+        [
+         "It",
+         "s"
+        ],
+        [
+         "is being fixed",
+         "v"
+        ],
+        [
+         "now",
+         "x"
+        ]
+       ]
+      ],
+      "c": "will be＋p.p.（會被…）；is being＋p.p.（正在被…）"
+     },
+     "pt": [
+      "未來的被動：will be＋過去分詞（will be sent）。",
+      "正在被處理：is being＋過去分詞（is being fixed）。",
+      "can／should 也一樣：can be used、should be checked。"
+     ],
+     "m": {
+      "en": "Your order will be delivered tomorrow.",
+      "zh": "您的訂單明天會送達。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Clients' problems should be solved quickly.",
+       "zh": "客戶的問題應該要快速解決。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Our room is being cleaned.",
+       "zh": "我們的房間正在打掃。"
+      },
+      {
+       "tag": "生活",
+       "en": "This app can be used on any phone.",
+       "zh": "這個 App 任何手機都能用。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "報告會在週五前完成。",
+       "en": "The report will be finished by Friday."
+      },
+      {
+       "zh": "電梯正在維修。",
+       "en": "The elevator is being repaired."
+      },
+      {
+       "zh": "這張表今天要交出去。",
+       "en": "This form should be submitted today."
+      }
+     ],
+     "mk": "用 will be …ed 寫一句你會跟客戶說的話（例如出貨、安裝的時間）。"
+    },
+    {
+     "t": "常用片語：be＋過去分詞＋介系詞",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "be＋p.p.＋介系詞",
+       "l": [
+        "be located in",
+        "be interested in",
+        "be satisfied with",
+        "be locked into"
+       ]
+      },
+      "b": {
+       "h": "例句",
+       "l": [
+        "The hotel is located near Asok.",
+        "I'm satisfied with my performance."
+       ]
+      },
+      "c": "介系詞要整組背，最常錯在這裡"
+     },
+     "pt": [
+      "很多常用說法長得像被動：be located in、be interested in、be satisfied with。",
+      "介系詞要跟著一起背，最常錯在這裡。",
+      "be locked into a contract：被合約綁住（業務很常用）。"
+     ],
+     "m": {
+      "en": "I'm satisfied with my performance.",
+      "zh": "我對自己的表現很滿意。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Most clients were locked into a contract.",
+       "zh": "大部分客戶都被合約綁住。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Our hotel is located near Asok station.",
+       "zh": "我們的飯店在 Asok 站附近。"
+      },
+      {
+       "tag": "面試",
+       "en": "I'm interested in cybersecurity.",
+       "zh": "我對資安有興趣。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I'm satisfied for my performance",
+       "r": "I'm satisfied with my performance",
+       "why": "satisfied 搭配 with"
+      },
+      {
+       "w": "they have to use them till the period end",
+       "r": "they were locked into a contract",
+       "why": "「被合約綁住」的固定說法"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "這家公司在台北。",
+       "en": "The company is located in Taipei."
+      },
+      {
+       "zh": "我對這個職缺很有興趣。",
+       "en": "I'm very interested in this position."
+      },
+      {
+       "zh": "客戶對我們的服務很滿意。",
+       "en": "Our clients are happy with our service."
+      }
+     ],
+     "mk": "用 be interested in 說你對哪一種工作或產業有興趣。"
+    }
+   ]
+  },
+  {
+   "topic": "連接詞",
+   "why": "把短句連起來，英文就會變流暢、聽起來更專業。這就是你在練的「骨架句 → 加細節 → 連成長句」。",
+   "song": {
+    "t": "With or Without You",
+    "n": "歌名裡的 or 就是連接詞：A or B。這首我們一起拆過，再聽一次，圈出 and、but、or 出現的地方，想想它們連起了哪兩件事。"
+   },
+   "L": [
+    {
+     "t": "and／but／so：最基本的三個",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "I've been in sales for ten years",
+         "x"
+        ],
+        [
+         "so",
+         "v"
+        ],
+        [
+         "I'm a great fit",
+         "x"
+        ]
+       ]
+      ],
+      "c": "and 加上、but 轉折、so 帶出結果"
+     },
+     "pt": [
+      "and：加上；but：但是（轉折）；so：所以（帶出結果）。",
+      "so 前面講原因，後面講結果。",
+      "口語裡 so 比 as a result 常用很多。"
+     ],
+     "m": {
+      "en": "I've been in sales for ten years, so I'm a great fit for this position.",
+      "zh": "我做業務十年了，所以很適合這個職位。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I learned a lot, but an office environment suits me better.",
+       "zh": "我學到很多，但辦公室的環境比較適合我。"
+      },
+      {
+       "tag": "旅行",
+       "en": "It was hot, so we went to a café.",
+       "zh": "天氣很熱，所以我們去了咖啡廳。"
+      },
+      {
+       "tag": "生活",
+       "en": "I go bouldering and work out at the gym.",
+       "zh": "我會攀岩，也會去健身房。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "我很累，但很開心。",
+       "en": "I'm tired, but happy."
+      },
+      {
+       "zh": "下雨了，所以我們搭計程車。",
+       "en": "It was raining, so we took a taxi."
+      },
+      {
+       "zh": "我喜歡泰國菜，也喜歡日本菜。",
+       "en": "I like Thai food and Japanese food."
+      }
+     ],
+     "mk": "用 so 和 but，把你的工作經歷連成兩句話。"
+    },
+    {
+     "t": "because 和 because of",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "because＋句子",
+       "l": [
+        "because I performed well"
+       ]
+      },
+      "b": {
+       "h": "because of＋名詞",
+       "l": [
+        "because of my performance"
+       ]
+      },
+      "c": "看後面接的是「句子」還是「名詞」"
+     },
+     "pt": [
+      "because 後面接完整的句子（主詞＋動詞）。",
+      "because of 後面只接名詞。",
+      "because 開頭的句子要有另一半：Because…, I…。"
+     ],
+     "m": {
+      "en": "Because of my performance, I was rewarded with a trip to Japan.",
+      "zh": "因為我的表現，我被獎勵去日本旅遊。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Because I've worked in different industries, I'm a quick learner.",
+       "zh": "因為我待過不同產業，所以學東西很快。"
+      },
+      {
+       "tag": "旅行",
+       "en": "We stayed inside because of the rain.",
+       "zh": "因為下雨，我們待在室內。"
+      },
+      {
+       "tag": "生活",
+       "en": "I study English because I want a better job.",
+       "zh": "我學英文是因為想找更好的工作。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "Because my great performance",
+       "r": "Because of my performance",
+       "why": "接名詞要用 because of"
+      },
+      {
+       "w": "Because my background, I used to change environments",
+       "r": "Because I've worked in different industries,…",
+       "why": "because 後面接完整句子"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "因為塞車，我遲到了。",
+       "en": "I was late because of the traffic."
+      },
+      {
+       "zh": "因為我喜歡跟人聊天，所以選擇做業務。",
+       "en": "I chose sales because I like talking to people."
+      },
+      {
+       "zh": "因為天氣，班機延誤了。",
+       "en": "The flight was delayed because of the weather."
+      }
+     ],
+     "mk": "用 because 說說你為什麼想做 AI 相關的業務。"
+    },
+    {
+     "t": "although／even though／however：雖然、然而",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "Although I have no coding background",
+         "x"
+        ],
+        [
+         "，",
+         "v"
+        ],
+        [
+         "I built an app",
+         "x"
+        ]
+       ]
+      ],
+      "c": "although 後面講讓步，逗號後面講重點（不要再加 but）"
+     },
+     "pt": [
+      "although／even though＋句子：雖然…（後面不要再加 but）。",
+      "however：然而，通常放在新句子開頭，後面加逗號。",
+      "中文說「雖然…但是…」，英文只選一個：although 或 but。"
+     ],
+     "m": {
+      "en": "Although I have no coding background, I built an app with AI.",
+      "zh": "雖然我沒有寫程式的背景，我還是用 AI 做了一個 App。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Although the job was hard, I learned a lot.",
+       "zh": "雖然工作很辛苦，我學到很多。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Although it's only fifty-fifty, I'll bring an umbrella just in case.",
+       "zh": "雖然機率只有一半，我還是帶把傘以防萬一。"
+      },
+      {
+       "tag": "生活",
+       "en": "I was tired. However, I still went to the gym.",
+       "zh": "我很累。然而，我還是去了健身房。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "雖然很貴，但很好吃。",
+       "en": "Although it was expensive, it was delicious."
+      },
+      {
+       "zh": "即使下雨，我們還是出門了。",
+       "en": "Even though it was raining, we went out."
+      },
+      {
+       "zh": "價格很好。然而，交期太長了。",
+       "en": "The price is good. However, the lead time is too long."
+      }
+     ],
+     "mk": "用 Although… 說一句關於你轉換跑道的話。"
+    },
+    {
+     "t": "when／while／before／after：時間連接詞",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "dot",
+        "x": -0.55,
+        "l": "合約到期"
+       },
+       {
+        "t": "dot",
+        "x": -0.25,
+        "l": "先打給我"
+       }
+      ],
+      "c": "When A, B：A 一發生，B 就跟著發生"
+     },
+     "pt": [
+      "when：當…的時候；while：在…的期間（常搭配進行式）。",
+      "before／after：在…之前／之後。",
+      "講未來時，when／before／after 後面用現在式：When I get the job, I'll…"
+     ],
+     "m": {
+      "en": "When their contract ended, they called me first.",
+      "zh": "他們的合約一到期，就先打給我。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "While I was at Kyocera, I learned how to work in a Japanese company.",
+       "zh": "在京瓷的時候，我學會怎麼在日商工作。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Let's eat before we go to the market.",
+       "zh": "去市場之前先吃飯吧。"
+      },
+      {
+       "tag": "生活",
+       "en": "After I finish this lesson, I'll review my words.",
+       "zh": "上完這堂課，我會複習單字。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "In that time I feel like I want to learn another new ability.",
+       "r": "At that time, I wanted to learn new skills.",
+       "why": "講「當時」用 at that time＋過去式"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我到飯店的時候會傳訊息給你。",
+       "en": "I'll text you when I get to the hotel."
+      },
+      {
+       "zh": "我在等車的時候背單字。",
+       "en": "I study words while I'm waiting for the bus."
+      },
+      {
+       "zh": "簽約前要先看清楚。",
+       "en": "Read it carefully before you sign."
+      }
+     ],
+     "mk": "用 When… 說一個你在業務工作中遇過的情況。"
+    }
+   ]
+  },
+  {
+   "topic": "關係子句",
+   "why": "用來把「人、東西、地方」說得更清楚，句子一下子就變得很像母語人士。介紹公司、介紹產品必備。",
+   "song": {
+    "t": "Where the Streets Have No Name",
+    "n": "歌名就是關係子句：where 後面在描述那個地方——「街道沒有名字的地方」。邊聽邊找：歌裡還有哪些 where、that、what？"
+   },
+   "L": [
+    {
+     "t": "who：描述「人」",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "a salesperson",
+         "o"
+        ],
+        [
+         "who",
+         "v"
+        ],
+        [
+         "really listens to clients",
+         "x"
+        ]
+       ]
+      ],
+      "c": "人＋who＋說明：「…的人」"
+     },
+     "pt": [
+      "要描述一個人，就在後面加 who＋說明。",
+      "中文的說明放前面（會聽客戶說話的業務），英文是「人先講，說明放後面」。",
+      "who 後面的動詞要跟前面的人搭配（a person who listens）。"
+     ],
+     "m": {
+      "en": "I'm a salesperson who really listens to clients.",
+      "zh": "我是一個真的會聽客戶說話的業務。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Taki is a friend who sells silver jewelry.",
+       "zh": "Taki 是一個賣銀飾的朋友。"
+      },
+      {
+       "tag": "面試",
+       "en": "I want to work with people who are curious.",
+       "zh": "我想跟有好奇心的人一起工作。"
+      },
+      {
+       "tag": "生活",
+       "en": "I met a classmate who works in AI.",
+       "zh": "我認識一個在做 AI 的同學。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "我需要一個會說中文的導遊。",
+       "en": "I need a guide who speaks Chinese."
+      },
+      {
+       "zh": "她就是幫我們拍照的那個人。",
+       "en": "She's the one who took our photo."
+      },
+      {
+       "zh": "喜歡攀岩的人通常很友善。",
+       "en": "People who like bouldering are usually friendly."
+      }
+     ],
+     "mk": "用 … who … 介紹一個你認識的人。"
+    },
+    {
+     "t": "that／which：描述「東西」",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "a company",
+         "o"
+        ],
+        [
+         "that",
+         "v"
+        ],
+        [
+         "doesn't encourage overtime",
+         "x"
+        ]
+       ]
+      ],
+      "c": "東西＋that／which＋說明"
+     },
+     "pt": [
+      "描述東西用 that 或 which，口語 that 最常用。",
+      "描述人也可以用 that，但 who 比較清楚。",
+      "which 前面有逗號時是「補充說明」：Kyocera, which is a Japanese company, …"
+     ],
+     "m": {
+      "en": "I'm looking for a company that doesn't encourage overtime.",
+      "zh": "我在找一家不鼓勵加班的公司。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Kyocera is a company that leases printers.",
+       "zh": "京瓷是一家出租印表機的公司。"
+      },
+      {
+       "tag": "旅行",
+       "en": "I bought a ring that has a bottle gourd pattern.",
+       "zh": "我買了一個有葫蘆圖紋的戒指。"
+      },
+      {
+       "tag": "生活",
+       "en": "I built an app that helps me learn words.",
+       "zh": "我做了一個幫我學單字的 App。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "這是一家做資安的公司。",
+       "en": "This is a company that works on cybersecurity."
+      },
+      {
+       "zh": "我喜歡不會太辣的菜。",
+       "en": "I like dishes that aren't too spicy."
+      },
+      {
+       "zh": "這是一個幫我省很多時間的工具。",
+       "en": "This is a tool that saves me a lot of time."
+      }
+     ],
+     "mk": "用 a company that… 描述你理想中的公司。"
+    },
+    {
+     "t": "省略 that：口語最自然的說法",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "the app",
+         "o"
+        ],
+        [
+         "（that）",
+         "v"
+        ],
+        [
+         "I built",
+         "x"
+        ]
+       ]
+      ],
+      "c": "後面接「主詞＋動詞」的時候，that 可以省略"
+     },
+     "pt": [
+      "當 that 後面接的是「主詞＋動詞」，that 可以省略：the app (that) I built。",
+      "U2 的歌名 All I Want Is You 就是：All (that) I want is you。",
+      "口語幾乎都會省略，聽起來更自然。"
+     ],
+     "m": {
+      "en": "The app I built helps me learn English.",
+      "zh": "我做的 App 幫我學英文。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "The food we had last night was amazing.",
+       "zh": "我們昨晚吃的東西超好吃。"
+      },
+      {
+       "tag": "面試",
+       "en": "The clients I worked with trusted me.",
+       "zh": "跟我合作過的客戶都很信任我。"
+      },
+      {
+       "tag": "生活",
+       "en": "The song I'm learning is by U2.",
+       "zh": "我在學的那首歌是 U2 的。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "你推薦的那家餐廳很棒。",
+       "en": "The restaurant you recommended was great."
+      },
+      {
+       "zh": "這是我買的戒指。",
+       "en": "This is the ring I bought."
+      },
+      {
+       "zh": "我想要的工作是 AI 業務。",
+       "en": "The job I want is in AI sales."
+      }
+     ],
+     "mk": "用 The … I … 說一樣你最近買的、吃的，或學到的東西。"
+    },
+    {
+     "t": "what 和 where：「…的東西」「…的地方」",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "I find out",
+         "x"
+        ],
+        [
+         "what",
+         "v"
+        ],
+        [
+         "they need",
+         "o"
+        ]
+       ]
+      ],
+      "c": "what＝the thing that（…的東西）；where＝…的地方"
+     },
+     "pt": [
+      "what＝the thing that，意思是「…的東西、…的事」：what they need。",
+      "where 用來描述地點：a place where locals eat。",
+      "what 前面不要再放名詞：不能說 the thing what。"
+     ],
+     "m": {
+      "en": "I find out what they need. Then I help them fix it.",
+      "zh": "我先找出他們需要什麼，再幫他們解決。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "That's what I'm good at.",
+       "zh": "那就是我擅長的。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Is there a place where locals eat?",
+       "zh": "有當地人會去吃的地方嗎？"
+      },
+      {
+       "tag": "生活",
+       "en": "I'm still figuring out what fits me.",
+       "zh": "我還在找什麼適合我。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I find out what I need",
+       "r": "I find out what they need",
+       "why": "主詞要對：是客戶需要"
+      },
+      {
+       "w": "what can I do next",
+       "r": "what to do next／what I can do next",
+       "why": "放在句子中間時不用倒裝"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我懂你的意思。",
+       "en": "I know what you mean."
+      },
+      {
+       "zh": "這就是我們住的地方。",
+       "en": "This is where we're staying."
+      },
+      {
+       "zh": "告訴我你想要什麼。",
+       "en": "Tell me what you want."
+      }
+     ],
+     "mk": "用 What I care about most is… 說你做業務最重視的一件事。"
+    }
+   ]
+  },
+  {
+   "topic": "冠詞與名詞",
+   "why": "a、an、the 和名詞加不加 s，是台灣人最常錯、也最容易被聽出來的地方。",
+   "song": {
+    "t": "Ordinary Love",
+    "n": "歌名的 love 是不可數名詞，前面不用 a。邊聽邊找：歌裡哪些名詞前面有 the、哪些有 a、哪些什麼都沒有？"
+   },
+   "L": [
+    {
+     "t": "a 還是 an：看第一個「音」",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "a＋子音開頭",
+       "l": [
+        "a job",
+        "a university",
+        "a combo"
+       ]
+      },
+      "b": {
+       "h": "an＋母音開頭",
+       "l": [
+        "an app",
+        "an Americano",
+        "an hour",
+        "an AI tool"
+       ]
+      },
+      "c": "看的是發音，不是字母"
+     },
+     "pt": [
+      "看的是第一個「音」，不是字母：an hour（h 不發音）、a university（唸成 you）。",
+      "AI 唸 /eɪ/ 開頭，所以是 an AI tool。",
+      "中間有形容詞時看形容詞：an old app、a new app。"
+     ],
+     "m": {
+      "en": "I used Claude, an AI tool, to build an app.",
+      "zh": "我用 Claude 這個 AI 工具做了一個 App。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Could I have an iced latte, please?",
+       "zh": "可以給我一杯冰拿鐵嗎？"
+      },
+      {
+       "tag": "面試",
+       "en": "I became an apprentice.",
+       "zh": "我去當了學徒。"
+      },
+      {
+       "tag": "生活",
+       "en": "It takes about an hour to get there.",
+       "zh": "到那裡大約要一小時。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "a app／and AI tool",
+       "r": "an app／an AI tool",
+       "why": "母音開頭用 an"
+      },
+      {
+       "w": "Could I have a Americano?",
+       "r": "Could I have an Americano?",
+       "why": "Americano 是母音開頭"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我有一個點子。",
+       "en": "I have an idea."
+      },
+      {
+       "zh": "這是個很好的機會。",
+       "en": "This is a great opportunity."
+      },
+      {
+       "zh": "我等了一個小時。",
+       "en": "I waited for an hour."
+      }
+     ],
+     "mk": "用 a 和 an 各造一句，介紹你包包裡的兩樣東西。"
+    },
+    {
+     "t": "the：大家都知道是「哪一個」",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "a／an：隨便一個、第一次提到",
+       "l": [
+        "I bought a ring."
+       ]
+      },
+      "b": {
+       "h": "the：特定的那一個",
+       "l": [
+        "The ring has a gourd pattern."
+       ]
+      },
+      "c": "第一次說 a，再說到同一個就用 the"
+     },
+     "pt": [
+      "第一次提到用 a，再提到同一個用 the。",
+      "大家都知道是哪一個的，也用 the：the real problem、the airport。",
+      "國家、城市、人名前面不加 the：a trip to Japan，不是 the Japan。"
+     ],
+     "m": {
+      "en": "First, I listen. Then I find the real problem.",
+      "zh": "我先聽，再找出真正的問題。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Can we get the check, please?",
+       "zh": "可以結帳嗎？"
+      },
+      {
+       "tag": "面試",
+       "en": "The most important thing is to listen.",
+       "zh": "最重要的是傾聽。"
+      },
+      {
+       "tag": "生活",
+       "en": "I bought a ring in Bangkok. The ring is handmade.",
+       "zh": "我在曼谷買了一個戒指，這個戒指是手工的。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "a trip to the Japan",
+       "r": "a trip to Japan",
+       "why": "國家名前不加 the"
+      },
+      {
+       "w": "I'm going to hotel.",
+       "r": "I'm going to my hotel.",
+       "why": "要加 my 或 the"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "請把門關上。",
+       "en": "Please close the door."
+      },
+      {
+       "zh": "我們去了曼谷。",
+       "en": "We went to Bangkok."
+      },
+      {
+       "zh": "這是我吃過最好吃的芒果。",
+       "en": "This is the best mango I've ever had."
+      }
+     ],
+     "mk": "先用 a 介紹一樣東西，下一句再用 the 說明它。"
+    },
+    {
+     "t": "可數和不可數",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "可數：可以加 a、加 s",
+       "l": [
+        "a job → jobs",
+        "a skill → skills",
+        "a suggestion"
+       ]
+      },
+      "b": {
+       "h": "不可數：不加 a、不加 s",
+       "l": [
+        "experience（經驗）",
+        "information",
+        "advice",
+        "feedback"
+       ]
+      },
+      "c": ""
+     },
+     "pt": [
+      "不可數名詞不加 a，也不加 s：information、advice、feedback、experience（經驗）。",
+      "要說數量時用 some、a lot of、a piece of。",
+      "experience 當「一次經歷」時可數：a great experience。"
+     ],
+     "m": {
+      "en": "I have solid sales experience.",
+      "zh": "我有扎實的業務經驗。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Could you give me some feedback?",
+       "zh": "可以給我一些回饋嗎？"
+      },
+      {
+       "tag": "旅行",
+       "en": "Do you have any information about the tours?",
+       "zh": "有這些行程的資料嗎？"
+      },
+      {
+       "tag": "生活",
+       "en": "It was a great experience.",
+       "zh": "那是一次很棒的經歷。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I have a solid sales experience",
+       "r": "I have solid sales experience",
+       "why": "經驗（不可數）不加 a"
+      },
+      {
+       "w": "I want to learn another new ability",
+       "r": "I wanted to learn new skills",
+       "why": "技能用 skills"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我需要一些建議。",
+       "en": "I need some advice."
+      },
+      {
+       "zh": "謝謝你提供的資訊。",
+       "en": "Thanks for the information."
+      },
+      {
+       "zh": "我有十年的業務經驗。",
+       "en": "I have ten years of sales experience."
+      }
+     ],
+     "mk": "用 advice 或 feedback 造一句，請面試官或朋友給你意見。"
+    },
+    {
+     "t": "複數別忘了加 s",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "one country",
+         "o"
+        ],
+        [
+         "→",
+         "v"
+        ],
+        [
+         "many countries",
+         "o"
+        ]
+       ]
+      ],
+      "c": "兩個以上要加 s／es；子音＋y 結尾變 ies"
+     },
+     "pt": [
+      "兩個以上、或泛指一整類時，名詞要加 s：clients、printers、opportunities。",
+      "one of＋複數：one of our favorite snacks。",
+      "特別的複數：person → people、salesperson → salespeople。"
+     ],
+     "m": {
+      "en": "You've traveled to a lot of countries. Which one do you like the most?",
+      "zh": "你去過很多國家，最喜歡哪一個？"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I build relationships with clients quickly.",
+       "zh": "我很快就能跟客戶建立關係。"
+      },
+      {
+       "tag": "旅行",
+       "en": "Stinky tofu is one of our favorite snacks.",
+       "zh": "臭豆腐是我們最愛的小吃之一。"
+      },
+      {
+       "tag": "面試",
+       "en": "I was one of the top salespeople.",
+       "zh": "我是頂尖業務之一。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "one of our favorite snack",
+       "r": "one of our favorite snacks",
+       "why": "one of 後面接複數"
+      },
+      {
+       "w": "You travel to a lot of country",
+       "r": "You've traveled to a lot of countries",
+       "why": "a lot of 後面加複數"
+      },
+      {
+       "w": "I have a quick relationship with client",
+       "r": "I build relationships with clients quickly",
+       "why": "泛指客戶用複數"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我們買了很多紀念品。",
+       "en": "We bought a lot of souvenirs."
+      },
+      {
+       "zh": "她是我最好的朋友之一。",
+       "en": "She's one of my best friends."
+      },
+      {
+       "zh": "我們公司有五十個員工。",
+       "en": "Our company has fifty employees."
+      }
+     ],
+     "mk": "用 one of the… 說一個你最喜歡的地方或食物。"
+    }
+   ]
+  },
+  {
+   "topic": "介系詞",
+   "why": "in、on、at 和「動詞＋介系詞」最需要整組背。每天記幾個，比一次背一整本有效。",
+   "song": {
+    "t": "Pride (In the Name of Love)",
+    "n": "副標題 in the name of 是固定的介系詞片語，意思是「以…之名」。邊聽邊圈出 in、on、at、of 出現的地方。"
+   },
+   "L": [
+    {
+     "t": "時間：in／on／at",
+     "dg": {
+      "k": "nest",
+      "items": [
+       [
+        "in",
+        "in December／in 2027／in the morning"
+       ],
+       [
+        "on",
+        "on Monday／on December 20"
+       ],
+       [
+        "at",
+        "at 9:00／at night／at noon"
+       ]
+      ],
+      "c": "範圍越大用 in，某一天用 on，某個時間點用 at"
+     },
+     "pt": [
+      "in：月份、年份、季節、早上下午（in the morning）。",
+      "on：星期幾、某一天（on Friday、on December 20）。",
+      "at：幾點幾分、at night、at noon。"
+     ],
+     "m": {
+      "en": "My interview is on Friday at 10 a.m.",
+      "zh": "我的面試在星期五早上十點。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "Our flight leaves at 7 in the morning.",
+       "zh": "我們的飛機早上七點起飛。"
+      },
+      {
+       "tag": "生活",
+       "en": "I took the TOEIC on December 20.",
+       "zh": "我 12 月 20 日考了多益。"
+      },
+      {
+       "tag": "面試",
+       "en": "I can start in January.",
+       "zh": "我一月可以開始上班。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "我們星期六晚上見。",
+       "en": "See you on Saturday night."
+      },
+      {
+       "zh": "店在晚上十點關門。",
+       "en": "The shop closes at 10 p.m."
+      },
+      {
+       "zh": "我 2027 年想去清邁。",
+       "en": "I want to go to Chiang Mai in 2027."
+      }
+     ],
+     "mk": "用 on 和 at 說出你下次上英文課的時間。"
+    },
+    {
+     "t": "地點：in／on／at",
+     "dg": {
+      "k": "nest",
+      "items": [
+       [
+        "in",
+        "in Bangkok／in the office／in the car"
+       ],
+       [
+        "on",
+        "on Booking.com／on my resume／on Google Maps"
+       ],
+       [
+        "at",
+        "at the airport／at a stall／at an event"
+       ]
+      ],
+      "c": "in 在裡面、on 在表面或網站上、at 在某一個點"
+     },
+     "pt": [
+      "in：在城市、國家、空間裡面（in Bangkok、in the car）。",
+      "on：在表面、網站、App、紙上（on Booking.com、on my resume）。",
+      "at：在某一個「點」或活動（at the airport、at an event）。"
+     ],
+     "m": {
+      "en": "As you can see on my resume, I was a top performer.",
+      "zh": "如您在我履歷上看到的，我是頂尖業務。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "I already paid on Booking.com.",
+       "zh": "我已經在 Booking.com 付過了。"
+      },
+      {
+       "tag": "旅行",
+       "en": "You can see it on Google Maps.",
+       "zh": "你可以在 Google 地圖上看到。"
+      },
+      {
+       "tag": "旅行",
+       "en": "It was at a small stall at an event.",
+       "zh": "是在一個活動的小攤子上。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I already paid in book.com.",
+       "r": "I already paid on Booking.com.",
+       "why": "網站用 on"
+      },
+      {
+       "w": "you can see into my resume",
+       "r": "you can see on my resume",
+       "why": "履歷（紙上）用 on"
+      },
+      {
+       "w": "We plan to stay Bangkok",
+       "r": "We're staying in Bangkok",
+       "why": "城市用 in"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我在機場。",
+       "en": "I'm at the airport."
+      },
+      {
+       "zh": "我在 IG 上看到的。",
+       "en": "I saw it on Instagram."
+      },
+      {
+       "zh": "他住在清邁。",
+       "en": "He lives in Chiang Mai."
+      }
+     ],
+     "mk": "說你在哪裡看到一個職缺（on 104、on LinkedIn），以及那家公司在哪裡（in Taipei）。"
+    },
+    {
+     "t": "動詞、形容詞＋介系詞：固定搭配",
+     "dg": {
+      "k": "blocks",
+      "rows": [
+       [
+        [
+         "listen",
+         "v"
+        ],
+        [
+         "to",
+         "x"
+        ]
+       ],
+       [
+        [
+         "happy",
+         "v"
+        ],
+        [
+         "with",
+         "x"
+        ]
+       ],
+       [
+        [
+         "curious",
+         "v"
+        ],
+        [
+         "about",
+         "x"
+        ]
+       ],
+       [
+        [
+         "apply",
+         "v"
+        ],
+        [
+         "for",
+         "x"
+        ]
+       ]
+      ],
+      "c": "這些介系詞跟著前面的字走，要整組背"
+     },
+     "pt": [
+      "有些動詞、形容詞後面一定跟某個介系詞，要整組背。",
+      "最常用：listen to、apply for、happy with、curious about、good at、get into。",
+      "中文沒有這些介系詞，所以最容易漏掉。"
+     ],
+     "m": {
+      "en": "I listen to the client's problems and solve them.",
+      "zh": "我傾聽客戶的問題，然後解決它們。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I'm really curious about my clients.",
+       "zh": "我對我的客戶真的很好奇。"
+      },
+      {
+       "tag": "旅行",
+       "en": "How did you get into the silver jewelry business?",
+       "zh": "你是怎麼開始做銀飾生意的？"
+      },
+      {
+       "tag": "面試",
+       "en": "I'm applying for sales positions.",
+       "zh": "我在應徵業務職缺。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "listen the problem from the client",
+       "r": "listen to the client's problems",
+       "why": "listen 後面要加 to"
+      },
+      {
+       "w": "happy to our service",
+       "r": "happy with our service",
+       "why": "happy 搭配 with"
+      },
+      {
+       "w": "I'm truly interesting about the client",
+       "r": "I'm really curious about my clients",
+       "why": "curious about"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "你在等誰？",
+       "en": "Who are you waiting for?"
+      },
+      {
+       "zh": "我很擅長跟人聊天。",
+       "en": "I'm good at talking to people."
+      },
+      {
+       "zh": "這件 T 恤搭什麼褲子好？",
+       "en": "What pants go with this T-shirt?"
+      }
+     ],
+     "mk": "用 apply for 和 curious about 各造一句。"
+    },
+    {
+     "t": "for／since／ago／during：時間長度",
+     "dg": {
+      "k": "tl",
+      "m": [
+       {
+        "t": "arc",
+        "a": -0.75,
+        "b": 0,
+        "l": "for 十年"
+       },
+       {
+        "t": "dot",
+        "x": -0.4,
+        "l": "兩年前（ago）"
+       }
+      ],
+      "c": "for＋一段時間、since＋起點、…ago＝多久以前"
+     },
+     "pt": [
+      "for＋一段時間：for ten years、for five days。",
+      "since＋起點：since 2016、since August（常搭配完成式）。",
+      "…ago：多久以前（搭配過去式）；during＋一段期間：during that time。"
+     ],
+     "m": {
+      "en": "I worked at Kyocera for two years. During that time, I learned how to talk to clients.",
+      "zh": "我在京瓷待了兩年，那段時間我學會怎麼跟客戶溝通。"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "We're staying for five days.",
+       "zh": "我們要待五天。"
+      },
+      {
+       "tag": "生活",
+       "en": "I've been studying grammar since December.",
+       "zh": "我從十二月開始學文法。"
+      },
+      {
+       "tag": "面試",
+       "en": "I left woodworking a few months ago.",
+       "zh": "我幾個月前離開了木工。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "it's about 10 years",
+       "r": "The first time was about ten years ago.",
+       "why": "說「多久以前」要加 ago"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "我在京瓷工作了兩年。",
+       "en": "I worked at Kyocera for two years."
+      },
+      {
+       "zh": "我從八月開始就沒工作了。",
+       "en": "I haven't worked since August."
+      },
+      {
+       "zh": "我三天前到曼谷的。",
+       "en": "I arrived in Bangkok three days ago."
+      }
+     ],
+     "mk": "用 for 和 ago 各造一句，介紹你的工作經歷。"
+    }
+   ]
+  },
+  {
+   "topic": "條件句",
+   "why": "if 句是談判、提案、邀約的核心。業務說「如果您…，我們可以…」，就是這週的句型。",
+   "song": {
+    "t": "If God Will Send His Angels",
+    "n": "歌名就是 if 開頭的條件句。邊聽邊想：歌手在問「如果…的話，會怎樣」？歌裡還有哪些 if？"
+   },
+   "L": [
+    {
+     "t": "真實條件：If＋現在式，will／can＋動詞",
+     "dg": {
+      "k": "branch",
+      "if": "If you come to Taiwan,",
+      "then": "I can show you around.",
+      "c": "有可能發生的事：If 後面用現在式，另一半用 will／can"
+     },
+     "pt": [
+      "有可能發生的事：If＋現在式，另一半用 will／can＋動詞原形。",
+      "If 後面不要用 will：If it rains（不是 If it will rain）。",
+      "If 放在前面要加逗號；放在後面不用。"
+     ],
+     "m": {
+      "en": "If you come to Taiwan, I can show you around.",
+      "zh": "你來台灣的話，我可以帶你逛逛。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "If a client has a problem, I'll solve it quickly.",
+       "zh": "客戶有問題的話，我會很快解決。"
+      },
+      {
+       "tag": "旅行",
+       "en": "If it rains, we'll go to a mall.",
+       "zh": "如果下雨，我們就去百貨公司。"
+      },
+      {
+       "tag": "生活",
+       "en": "If I get the job, I'll celebrate with my friends.",
+       "zh": "如果拿到這份工作，我會跟朋友慶祝。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "如果你需要幫忙，打給我。",
+       "en": "If you need help, call me."
+      },
+      {
+       "zh": "如果我們早點出發，就不會塞車。",
+       "en": "If we leave early, we'll avoid the traffic."
+      },
+      {
+       "zh": "如果您簽一年約，我們可以打九折。",
+       "en": "If you sign a one-year contract, we can give you 10% off."
+      }
+     ],
+     "mk": "用 If you…, we can… 寫一句你會跟客戶說的話。"
+    },
+    {
+     "t": "假設：If＋過去式，would＋動詞",
+     "dg": {
+      "k": "branch",
+      "if": "If I had more time,",
+      "then": "I'd travel more.",
+      "c": "不是真的、或不太可能：If＋過去式，would＋動詞"
+     },
+     "pt": [
+      "想像的、不是真的：If＋過去式，另一半用 would＋動詞原形。",
+      "be 動詞一律用 were：If I were you…（給建議的經典句）。",
+      "I'd＝I would。"
+     ],
+     "m": {
+      "en": "If I were you, I'd try it.",
+      "zh": "如果我是你，我會試試看。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "If I could choose, I'd work in AI sales.",
+       "zh": "如果可以選，我會做 AI 業務。"
+      },
+      {
+       "tag": "旅行",
+       "en": "If I had more time, I'd visit Chiang Mai too.",
+       "zh": "如果時間多一點，我也會去清邁。"
+      },
+      {
+       "tag": "生活",
+       "en": "If I were rich, I'd open a climbing gym.",
+       "zh": "如果我很有錢，我會開一間攀岩館。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "如果我會說泰文，就會簡單很多。",
+       "en": "If I spoke Thai, it would be much easier."
+      },
+      {
+       "zh": "如果我是你，我會先更新履歷。",
+       "en": "If I were you, I'd update my resume first."
+      },
+      {
+       "zh": "如果可以重來，我會更早學英文。",
+       "en": "If I could start over, I'd learn English earlier."
+      }
+     ],
+     "mk": "用 If I were you, I'd… 給朋友一個建議。"
+    },
+    {
+     "t": "unless／as long as／just in case",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "unless＝if…not",
+       "l": [
+        "Unless it rains, we'll walk."
+       ]
+      },
+      "b": {
+       "h": "just in case＝以防萬一",
+       "l": [
+        "I'll bring an umbrella, just in case."
+       ]
+      },
+      "c": ""
+     },
+     "pt": [
+      "unless＝除非（＝if … not）。",
+      "as long as＝只要…就。",
+      "just in case＝以防萬一，放句尾最自然；in case＋句子：in case it rains。"
+     ],
+     "m": {
+      "en": "I'll bring an umbrella, just in case.",
+      "zh": "我會帶把傘，以防萬一。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "As long as the client is happy, I'm happy.",
+       "zh": "只要客戶開心，我就開心。"
+      },
+      {
+       "tag": "旅行",
+       "en": "We'll take a taxi unless the BTS is faster.",
+       "zh": "除非捷運比較快，不然我們搭計程車。"
+      },
+      {
+       "tag": "生活",
+       "en": "Save my number in case you need help.",
+       "zh": "存一下我的號碼，以防你需要幫忙。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "只要你準時就沒問題。",
+       "en": "As long as you're on time, it's fine."
+      },
+      {
+       "zh": "除非你很忙，不然一起吃飯吧。",
+       "en": "Let's have dinner unless you're busy."
+      },
+      {
+       "zh": "多帶點現金，以防萬一。",
+       "en": "Bring some cash, just in case."
+      }
+     ],
+     "mk": "用 just in case 說你出門或去面試前會多準備什麼。"
+    },
+    {
+     "t": "I wish／I'd rather：願望和偏好",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "I wish＋過去式：希望現在不一樣",
+       "l": [
+        "I wish I spoke better English."
+       ]
+      },
+      "b": {
+       "h": "I'd rather＋動詞：比較想",
+       "l": [
+        "I'd rather work in an office."
+       ]
+      },
+      "c": ""
+     },
+     "pt": [
+      "I wish＋過去式：希望現在的情況不一樣。",
+      "I'd rather＋動詞原形＋than…：比較想…，而不想…。",
+      "I'd prefer＋名詞或 to V，意思差不多，比較正式。"
+     ],
+     "m": {
+      "en": "I'd rather work in an office than on a construction site.",
+      "zh": "我比較想在辦公室工作，而不是在工地。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I'd prefer a role with long-term clients.",
+       "zh": "我比較喜歡有長期客戶的職位。"
+      },
+      {
+       "tag": "旅行",
+       "en": "I wish we had more time in Bangkok.",
+       "zh": "真希望在曼谷能多待一點時間。"
+      },
+      {
+       "tag": "生活",
+       "en": "I'd rather stay home tonight.",
+       "zh": "我今晚比較想待在家。"
+      }
+     ],
+     "fx": [],
+     "dr": [
+      {
+       "zh": "真希望我會說泰文。",
+       "en": "I wish I could speak Thai."
+      },
+      {
+       "zh": "我比較想搭捷運。",
+       "en": "I'd rather take the BTS."
+      },
+      {
+       "zh": "真希望今天沒下雨。",
+       "en": "I wish it weren't raining today."
+      }
+     ],
+     "mk": "用 I'd rather… than… 說說你對工作的偏好。"
+    }
+   ]
+  },
+  {
+   "topic": "比較與修飾",
+   "why": "最後一週把「描述」的能力補齊：比較、最高級、-ed／-ing 形容詞、副詞。說話會更精準、更有說服力。",
+   "song": {
+    "t": "Even Better Than the Real Thing",
+    "n": "歌名是比較級：better than＝比…更好，even 加強語氣（甚至更好）。real thing 前面用 the，第 9 週學的冠詞也在這裡！"
+   },
+   "L": [
+    {
+     "t": "比較級：-er／more…than",
+     "dg": {
+      "k": "scale",
+      "items": [
+       [
+        "good",
+        40,
+        ""
+       ],
+       [
+        "better",
+        70,
+        "比較好"
+       ],
+       [
+        "the best",
+        95,
+        "最好"
+       ]
+      ],
+      "lo": "普通",
+      "hi": "最好",
+      "c": "兩個比：-er／more…than"
+     },
+     "pt": [
+      "短的形容詞加 er：cheaper、faster；長的前面加 more：more polite、more expensive。",
+      "不規則：good → better、bad → worse。",
+      "比較的對象用 than：better than…。"
+     ],
+     "m": {
+      "en": "An office environment suits me better.",
+      "zh": "辦公室的環境比較適合我。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "Japanese companies are more polite and strict.",
+       "zh": "日商比較有禮貌，也比較嚴格。"
+      },
+      {
+       "tag": "旅行",
+       "en": "The BTS is faster than a taxi.",
+       "zh": "捷運比計程車快。"
+      },
+      {
+       "tag": "生活",
+       "en": "My English is better than it was last year.",
+       "zh": "我的英文比去年好。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "the Japanese is more polite",
+       "r": "Japanese companies are more polite",
+       "why": "主詞是公司（複數），用 are"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "這個比那個便宜。",
+       "en": "This one is cheaper than that one."
+      },
+      {
+       "zh": "清邁比曼谷涼。",
+       "en": "Chiang Mai is cooler than Bangkok."
+      },
+      {
+       "zh": "我想要大一點的尺寸。",
+       "en": "I'd like a bigger size."
+      }
+     ],
+     "mk": "比較你待過的兩份工作：哪一份比較忙、比較有趣。"
+    },
+    {
+     "t": "最高級：the -est／the most",
+     "dg": {
+      "k": "scale",
+      "items": [
+       [
+        "cheap",
+        30,
+        ""
+       ],
+       [
+        "cheaper",
+        60,
+        ""
+       ],
+       [
+        "the cheapest",
+        95,
+        "最便宜"
+       ]
+      ],
+      "lo": "",
+      "hi": "最…",
+      "c": "三個以上比：the -est／the most"
+     },
+     "pt": [
+      "三個以上比，用最高級：the cheapest、the most interesting。",
+      "前面一定要加 the。",
+      "常搭配 one of the…（…之一），或 the best I've ever had（我吃過最好的）。"
+     ],
+     "m": {
+      "en": "Which city do you like the most?",
+      "zh": "你最喜歡哪個城市？"
+     },
+     "ex": [
+      {
+       "tag": "旅行",
+       "en": "This is the best mango sticky rice I've ever had.",
+       "zh": "這是我吃過最好吃的芒果糯米飯。"
+      },
+      {
+       "tag": "面試",
+       "en": "The most important thing is to listen to the client.",
+       "zh": "最重要的是傾聽客戶。"
+      },
+      {
+       "tag": "生活",
+       "en": "Bouldering is the most fun way to work out.",
+       "zh": "攀岩是最好玩的運動方式。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "Which city you like most?",
+       "r": "Which city do you like the most?",
+       "why": "問句要加 do；the most"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "哪一款最受歡迎？",
+       "en": "Which one is the most popular?"
+      },
+      {
+       "zh": "這是最便宜的方案。",
+       "en": "This is the cheapest plan."
+      },
+      {
+       "zh": "那是我人生中最棒的旅行之一。",
+       "en": "It was one of the best trips of my life."
+      }
+     ],
+     "mk": "用 the most 或 the best 說你在泰國最喜歡的一件事。"
+    },
+    {
+     "t": "-ed 和 -ing 形容詞",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "-ed：人的感覺",
+       "l": [
+        "I'm interested.",
+        "I'm surprised.",
+        "I'm tired."
+       ]
+      },
+      "b": {
+       "h": "-ing：帶給人這種感覺的事物",
+       "l": [
+        "It's interesting.",
+        "That's surprising!",
+        "The job is tiring."
+       ]
+      },
+      "c": "說「我很無聊」是 I'm bored，不是 I'm boring"
+     },
+     "pt": [
+      "-ed 描述「人的感覺」：I'm interested／surprised／bored。",
+      "-ing 描述「事物帶給人的感覺」：It's interesting／surprising／boring。",
+      "I'm boring 的意思是「我這個人很無趣」，要小心。"
+     ],
+     "m": {
+      "en": "That's so surprising!",
+      "zh": "太讓人意外了！"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I'm excited about this opportunity.",
+       "zh": "我對這個機會很興奮。"
+      },
+      {
+       "tag": "旅行",
+       "en": "The temple was amazing.",
+       "zh": "那間寺廟超讚。"
+      },
+      {
+       "tag": "生活",
+       "en": "I was so tired after bouldering.",
+       "zh": "攀岩完我好累。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "It's so surprise",
+       "r": "That's so surprising!",
+       "why": "描述事情用 -ing"
+      },
+      {
+       "w": "I'm truly interesting about the client",
+       "r": "I'm really curious about my clients",
+       "why": "人的感覺不能用 interesting"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "這部電影很無聊。",
+       "en": "This movie is boring."
+      },
+      {
+       "zh": "我對結果很滿意。",
+       "en": "I'm satisfied with the result."
+      },
+      {
+       "zh": "這個消息很令人興奮。",
+       "en": "The news is really exciting."
+      }
+     ],
+     "mk": "用 -ed 和 -ing 各造一句，描述你攀岩或旅行的感覺。"
+    },
+    {
+     "t": "形容詞 vs 副詞：good 和 well",
+     "dg": {
+      "k": "vs",
+      "a": {
+       "h": "形容詞：描述東西",
+       "l": [
+        "a good job",
+        "The flight was smooth."
+       ]
+      },
+      "b": {
+       "h": "副詞：描述「怎麼做」",
+       "l": [
+        "I did well.",
+        "I learn quickly."
+       ]
+      },
+      "c": ""
+     },
+     "pt": [
+      "形容詞描述「東西」，副詞描述「怎麼做」（通常加 ly：quick → quickly）。",
+      "good 的副詞是 well：I did well（不是 I did good）。",
+      "really、so 可以加強語氣：really great；very 不太搭 great、amazing 這種本身就很強的字。"
+     ],
+     "m": {
+      "en": "I did pretty well on the test.",
+      "zh": "我考試考得不錯。"
+     },
+     "ex": [
+      {
+       "tag": "面試",
+       "en": "I build relationships with clients quickly.",
+       "zh": "我很快就能跟客戶建立關係。"
+      },
+      {
+       "tag": "旅行",
+       "en": "It was really smooth.",
+       "zh": "非常順利。"
+      },
+      {
+       "tag": "生活",
+       "en": "I sleep well when I exercise.",
+       "zh": "有運動的時候我睡得很好。"
+      }
+     ],
+     "fx": [
+      {
+       "w": "I'm doing pretty great.（講考試）",
+       "r": "I did pretty well.",
+       "why": "描述「做得怎樣」用 well；講過去用過去式"
+      },
+      {
+       "w": "So I feel very great.",
+       "r": "It feels great.／I love it.",
+       "why": "very 不搭 great"
+      }
+     ],
+     "dr": [
+      {
+       "zh": "他英文說得很流利。",
+       "en": "He speaks English fluently."
+      },
+      {
+       "zh": "這是個簡單的問題。",
+       "en": "This is an easy question."
+      },
+      {
+       "zh": "我很快就回覆了客戶。",
+       "en": "I replied to the client quickly."
+      }
+     ],
+     "mk": "用 well 和 quickly 各造一句，描述你的工作表現。"
+    }
+   ]
+  }
+ ]
+}
