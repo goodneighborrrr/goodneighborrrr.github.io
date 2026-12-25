@@ -86,7 +86,18 @@
        "en": "This ring is handmade."
       }
      ],
-     "mk": "用 I'm 或 We're 說一句你現在的狀態：在哪裡、跟誰、在做什麼。"
+     "mk": "用 I'm 或 We're 說一句你現在的狀態：在哪裡、跟誰、在做什麼。",
+     "tq": {
+      "q": "The new branch manager ------- very experienced in client relations.",
+      "o": [
+       "being",
+       "is",
+       "to be",
+       "been"
+      ],
+      "a": 1,
+      "why": "句子一定要有動詞；主詞是一個人，用 is。"
+     }
     },
     {
      "t": "be 動詞和一般動詞，二選一",
@@ -160,7 +171,18 @@
        "en": "This café has combos."
       }
      ],
-     "mk": "寫兩句關於你自己的話：一句用 be 動詞（I am…），一句用一般動詞（I like… 或 I have…）。"
+     "mk": "寫兩句關於你自己的話：一句用 be 動詞（I am…），一句用一般動詞（I like… 或 I have…）。",
+     "tq": {
+      "q": "Most of our corporate clients ------- a service contract with another vendor.",
+      "o": [
+       "are have",
+       "having",
+       "have",
+       "is having"
+      ],
+      "a": 2,
+      "why": "have 是一般動詞，前面不加 be；clients 是複數，用 have。"
+     }
     },
     {
      "t": "主詞和動詞要搭配：一個還是很多",
@@ -257,7 +279,18 @@
        "en": "This information is useful."
       }
      ],
-     "mk": "用 People are… 和 My … is… 各造一句，描述你最近去的地方或認識的人。"
+     "mk": "用 People are… 和 My … is… 各造一句，描述你最近去的地方或認識的人。",
+     "tq": {
+      "q": "The information in the attached files ------- useful for next week's sales meeting.",
+      "o": [
+       "are",
+       "is",
+       "were",
+       "have been"
+      ],
+      "a": 1,
+      "why": "information 不可數，當單數，用 is（主詞是 information，不是 files）。"
+     }
     },
     {
      "t": "There is／There are：「某處有…」",
@@ -332,7 +365,18 @@
        "en": "There are a lot of challenges in this job."
       }
      ],
-     "mk": "用 There is 或 There are 介紹你家附近、或曼谷的一個地方。"
+     "mk": "用 There is 或 There are 介紹你家附近、或曼谷的一個地方。",
+     "tq": {
+      "q": "------- several job openings in the marketing department this month.",
+      "o": [
+       "There are",
+       "It is",
+       "They have",
+       "There is"
+      ],
+      "a": 0,
+      "why": "表示「有…」用 There is／are；openings 是複數，用 There are。"
+     }
     }
    ]
   },
@@ -410,7 +454,18 @@
        "en": "Taki sells silver jewelry at markets."
       }
      ],
-     "mk": "說一件你每週固定會做的事（攀岩、健身、上英文課…），用 every week 或 once a week。"
+     "mk": "說一件你每週固定會做的事（攀岩、健身、上英文課…），用 every week 或 once a week。",
+     "tq": {
+      "q": "Our technicians usually ------- the printers once a month.",
+      "o": [
+       "check",
+       "checks",
+       "checking",
+       "are check"
+      ],
+      "a": 0,
+      "why": "usually、once a month 表示習慣，用現在式；technicians 是複數，不加 s。"
+     }
     },
     {
      "t": "he／she／it 當主詞，動詞加 s",
@@ -500,7 +555,18 @@
        "en": "This company doesn't encourage overtime."
       }
      ],
-     "mk": "用 He、She 或 It 開頭，介紹一個你認識的人，或一樣你常用的東西（例如 Claude、你的 App）。"
+     "mk": "用 He、She 或 It 開頭，介紹一個你認識的人，或一樣你常用的東西（例如 Claude、你的 App）。",
+     "tq": {
+      "q": "The new software ------- users to track their sales in real time.",
+      "o": [
+       "allow",
+       "allowing",
+       "allows",
+       "are allowing"
+      ],
+      "a": 2,
+      "why": "software 是單數（it），現在式動詞要加 s。"
+     }
     },
     {
      "t": "現在進行式：正在、最近這陣子",
@@ -568,7 +634,18 @@
        "en": "They're waiting for us."
       }
      ],
-     "mk": "用 I'm …ing these days 說你最近在忙什麼。"
+     "mk": "用 I'm …ing these days 說你最近在忙什麼。",
+     "tq": {
+      "q": "The sales team ------- a new marketing plan at the moment.",
+      "o": [
+       "prepares",
+       "is preparing",
+       "prepare",
+       "prepared"
+      ],
+      "a": 1,
+      "why": "at the moment（此刻）表示正在進行，用 is＋V-ing。"
+     }
     },
     {
      "t": "進行式也能講「排好的行程」",
@@ -636,7 +713,18 @@
        "en": "I'm having an interview on Thursday."
       }
      ],
-     "mk": "說一個你已經排好的行程（下週、這個月），用 I'm …ing＋時間。"
+     "mk": "說一個你已經排好的行程（下週、這個月），用 I'm …ing＋時間。",
+     "tq": {
+      "q": "We ------- to Chiang Mai next Friday; the tickets are already booked.",
+      "o": [
+       "flying",
+       "are flying",
+       "flown",
+       "have flown"
+      ],
+      "a": 1,
+      "why": "已經訂好的行程，用 be＋V-ing 講未來。"
+     }
     }
    ]
   },
@@ -713,7 +801,18 @@
        "en": "We went to Wat Paknam yesterday."
       }
      ],
-     "mk": "用過去式說一件你在泰國旅行時發生的事：吃了什麼、去了哪裡。"
+     "mk": "用過去式說一件你在泰國旅行時發生的事：吃了什麼、去了哪裡。",
+     "tq": {
+      "q": "Last year, the company ------- its first office in Taichung.",
+      "o": [
+       "opens",
+       "has opened",
+       "opened",
+       "will open"
+      ],
+      "a": 2,
+      "why": "Last year 是明確的過去時間，用過去式。"
+     }
     },
     {
      "t": "常用的不規則過去式",
@@ -790,7 +889,18 @@
        "en": "I found a great coffee shop."
       }
      ],
-     "mk": "用 became、built、found 其中兩個，說說你過去的工作經驗。"
+     "mk": "用 became、built、found 其中兩個，說說你過去的工作經驗。",
+     "tq": {
+      "q": "Ms. Wu ------- the top salesperson in her region in 2025.",
+      "o": [
+       "become",
+       "became",
+       "becomes",
+       "becoming"
+      ],
+      "a": 1,
+      "why": "in 2025 是過去；become 的過去式是不規則的 became。"
+     }
     },
     {
      "t": "現在完成式：從過去一直到現在",
@@ -858,7 +968,18 @@
        "en": "I haven't decided yet."
       }
      ],
-     "mk": "用 I've … for … 說一件你持續到現在的事（攀岩、健身、學英文）。"
+     "mk": "用 I've … for … 說一件你持續到現在的事（攀岩、健身、學英文）。",
+     "tq": {
+      "q": "Mr. Lee ------- in the printing industry for over ten years.",
+      "o": [
+       "works",
+       "is working",
+       "has worked",
+       "work"
+      ],
+      "a": 2,
+      "why": "for over ten years 從過去延續到現在，用現在完成式。"
+     }
     },
     {
      "t": "過去式還是完成式？看有沒有「過去的時間點」",
@@ -926,7 +1047,18 @@
        "en": "So far, I've finished three weeks of grammar lessons."
       }
      ],
-     "mk": "各造一句：用過去式講「上次去泰國」，用完成式講「我去過泰國幾次」。"
+     "mk": "各造一句：用過去式講「上次去泰國」，用完成式講「我去過泰國幾次」。",
+     "tq": {
+      "q": "We ------- the contract with the new vendor two weeks ago.",
+      "o": [
+       "have signed",
+       "signed",
+       "sign",
+       "have been signing"
+      ],
+      "a": 1,
+      "why": "two weeks ago 是明確的過去時間點，不能用完成式，要用過去式。"
+     }
     }
    ]
   },
@@ -1004,7 +1136,18 @@
        "en": "OK, I'll give it a try."
       }
      ],
-     "mk": "想像在曼谷市場買衣服，用 I'll… 說兩句：一句決定買，一句說等一下再來。"
+     "mk": "想像在曼谷市場買衣服，用 I'll… 說兩句：一句決定買，一句說等一下再來。",
+     "tq": {
+      "q": "Thank you for your order. We ------- it to you by next Monday.",
+      "o": [
+       "ship",
+       "shipped",
+       "will ship",
+       "shipping"
+      ],
+      "a": 2,
+      "why": "by next Monday 是未來，答應客戶的事用 will＋原形。"
+     }
     },
     {
      "t": "be going to：之前就打算好的計畫",
@@ -1065,7 +1208,18 @@
        "en": "What are you going to do after the test?"
       }
      ],
-     "mk": "用 I'm going to… 說說你接下來三個月的計畫。"
+     "mk": "用 I'm going to… 說說你接下來三個月的計畫。",
+     "tq": {
+      "q": "The company is ------- hire five new sales representatives next quarter.",
+      "o": [
+       "go to",
+       "going to",
+       "going",
+       "goes to"
+      ],
+      "a": 1,
+      "why": "已經打算好的計畫：be going to＋原形。"
+     }
     },
     {
      "t": "can／should／might：能力、建議、可能",
@@ -1149,7 +1303,18 @@
        "en": "I can speak a little Thai."
       }
      ],
-     "mk": "用 might 和 should 各造一句，講你的求職或旅行計畫。"
+     "mk": "用 might 和 should 各造一句，講你的求職或旅行計畫。",
+     "tq": {
+      "q": "All applicants should ------- their résumés by Friday.",
+      "o": [
+       "submit",
+       "submits",
+       "submitting",
+       "to submit"
+      ],
+      "a": 0,
+      "why": "should 這類助動詞後面一律接原形動詞。"
+     }
     },
     {
      "t": "有禮貌地請求：Could you…／I'd like…",
@@ -1233,7 +1398,18 @@
        "en": "Could you use the meter, please?"
       }
      ],
-     "mk": "你在曼谷的飯店櫃台，用 Could you… 和 I'd like… 各說一句。"
+     "mk": "你在曼谷的飯店櫃台，用 Could you… 和 I'd like… 各說一句。",
+     "tq": {
+      "q": "I'd like ------- a meeting room for Thursday afternoon.",
+      "o": [
+       "book",
+       "to book",
+       "booking",
+       "booked"
+      ],
+      "a": 1,
+      "why": "I'd like 後面接 to＋原形動詞。"
+     }
     }
    ]
   },
@@ -1315,7 +1491,18 @@
        "en": "I need to update my resume."
       }
      ],
-     "mk": "用 I want to… 和 I need to… 說說你這個月的目標。"
+     "mk": "用 I want to… 和 I need to… 說說你這個月的目標。",
+     "tq": {
+      "q": "The company plans ------- a new branch in Kaohsiung next year.",
+      "o": [
+       "open",
+       "opening",
+       "to open",
+       "opened"
+      ],
+      "a": 2,
+      "why": "plan 後面接 to＋原形動詞。"
+     }
     },
     {
      "t": "enjoy／keep＋V-ing，have trouble＋V-ing",
@@ -1387,7 +1574,18 @@
        "en": "I have trouble remembering English words."
       }
      ],
-     "mk": "用 I enjoy… 和 I have trouble… 各說一句關於學英文的事。"
+     "mk": "用 I enjoy… 和 I have trouble… 各說一句關於學英文的事。",
+     "tq": {
+      "q": "Mr. Huang enjoys ------- with clients face to face.",
+      "o": [
+       "meet",
+       "to meet",
+       "meeting",
+       "met"
+      ],
+      "a": 2,
+      "why": "enjoy 後面接 V-ing。"
+     }
     },
     {
      "t": "介系詞後面的動詞要加 ing",
@@ -1466,7 +1664,18 @@
        "en": "Thanks for helping me."
       }
      ],
-     "mk": "用 I'm good at …ing 說一個你做業務的長處。"
+     "mk": "用 I'm good at …ing 說一個你做業務的長處。",
+     "tq": {
+      "q": "Thank you for ------- our booth at the trade show.",
+      "o": [
+       "visit",
+       "visiting",
+       "visited",
+       "to visit"
+      ],
+      "a": 1,
+      "why": "介系詞 for 後面的動詞要用 V-ing。"
+     }
     },
     {
      "t": "名詞＋to V：「可以拿來做…的」",
@@ -1543,7 +1752,18 @@
        "en": "I need someone to talk to."
       }
      ],
-     "mk": "用 places to… 或 something to… 推薦台灣一個地方給外國朋友。"
+     "mk": "用 places to… 或 something to… 推薦台灣一個地方給外國朋友。",
+     "tq": {
+      "q": "Ms. Tsai needs someone ------- the reports while she is away.",
+      "o": [
+       "check",
+       "checks",
+       "to check",
+       "checked"
+      ],
+      "a": 2,
+      "why": "名詞＋to V：someone to check＝來檢查的人。"
+     }
     }
    ]
   },
@@ -1638,7 +1858,18 @@
        "en": "Breakfast is served at seven."
       }
      ],
-     "mk": "用 is made by 或 is made with 介紹一樣你身上的東西。"
+     "mk": "用 is made by 或 is made with 介紹一樣你身上的東西。",
+     "tq": {
+      "q": "All of our silver rings ------- by hand in northern Thailand.",
+      "o": [
+       "make",
+       "are made",
+       "making",
+       "are making"
+      ],
+      "a": 1,
+      "why": "戒指是「被」做出來的，用被動 are＋過去分詞。"
+     }
     },
     {
      "t": "過去的被動：was／were＋過去分詞",
@@ -1705,7 +1936,18 @@
        "en": "I was invited to an interview."
       }
      ],
-     "mk": "用 I was …ed 說一件你在工作上被肯定的事。"
+     "mk": "用 I was …ed 說一件你在工作上被肯定的事。",
+     "tq": {
+      "q": "Mr. Chen ------- to regional manager last spring.",
+      "o": [
+       "promoted",
+       "was promoted",
+       "is promoting",
+       "promotes"
+      ],
+      "a": 1,
+      "why": "他是「被」升職，last spring 是過去，用 was＋過去分詞。"
+     }
     },
     {
      "t": "未來被動、正在被處理",
@@ -1784,7 +2026,18 @@
        "en": "This form should be submitted today."
       }
      ],
-     "mk": "用 will be …ed 寫一句你會跟客戶說的話（例如出貨、安裝的時間）。"
+     "mk": "用 will be …ed 寫一句你會跟客戶說的話（例如出貨、安裝的時間）。",
+     "tq": {
+      "q": "The new printers ------- in our office next Tuesday.",
+      "o": [
+       "will install",
+       "will be installed",
+       "installing",
+       "have installed"
+      ],
+      "a": 1,
+      "why": "印表機是「被」安裝，未來被動用 will be＋過去分詞。"
+     }
     },
     {
      "t": "常用片語：be＋過去分詞＋介系詞",
@@ -1860,7 +2113,18 @@
        "en": "Our clients are happy with our service."
       }
      ],
-     "mk": "用 be interested in 說你對哪一種工作或產業有興趣。"
+     "mk": "用 be interested in 說你對哪一種工作或產業有興趣。",
+     "tq": {
+      "q": "Most of our customers are satisfied ------- the quality of our service.",
+      "o": [
+       "with",
+       "at",
+       "for",
+       "on"
+      ],
+      "a": 0,
+      "why": "be satisfied with 是固定搭配。"
+     }
     }
    ]
   },
@@ -1935,7 +2199,18 @@
        "en": "I like Thai food and Japanese food."
       }
      ],
-     "mk": "用 so 和 but，把你的工作經歷連成兩句話。"
+     "mk": "用 so 和 but，把你的工作經歷連成兩句話。",
+     "tq": {
+      "q": "The price was higher than expected, ------- the client still signed the contract.",
+      "o": [
+       "so",
+       "but",
+       "because",
+       "or"
+      ],
+      "a": 1,
+      "why": "前後意思相反（貴，但還是簽了），用 but。"
+     }
     },
     {
      "t": "because 和 because of",
@@ -2007,7 +2282,18 @@
        "en": "The flight was delayed because of the weather."
       }
      ],
-     "mk": "用 because 說說你為什麼想做 AI 相關的業務。"
+     "mk": "用 because 說說你為什麼想做 AI 相關的業務。",
+     "tq": {
+      "q": "The flight to Bangkok was delayed ------- the heavy rain.",
+      "o": [
+       "because",
+       "because of",
+       "although",
+       "so"
+      ],
+      "a": 1,
+      "why": "後面只接名詞 the heavy rain，用 because of。"
+     }
     },
     {
      "t": "although／even though／however：雖然、然而",
@@ -2072,7 +2358,18 @@
        "en": "The price is good. However, the lead time is too long."
       }
      ],
-     "mk": "用 Although… 說一句關於你轉換跑道的話。"
+     "mk": "用 Although… 說一句關於你轉換跑道的話。",
+     "tq": {
+      "q": "------- the product is expensive, it sells very well.",
+      "o": [
+       "Despite",
+       "However",
+       "Although",
+       "Because of"
+      ],
+      "a": 2,
+      "why": "後面接完整句子、表示「雖然」，用 Although；Despite 和 Because of 後面要接名詞。"
+     }
     },
     {
      "t": "when／while／before／after：時間連接詞",
@@ -2139,7 +2436,18 @@
        "en": "Read it carefully before you sign."
       }
      ],
-     "mk": "用 When… 說一個你在業務工作中遇過的情況。"
+     "mk": "用 When… 說一個你在業務工作中遇過的情況。",
+     "tq": {
+      "q": "Please call me ------- you arrive at the hotel.",
+      "o": [
+       "when",
+       "during",
+       "between",
+       "since"
+      ],
+      "a": 0,
+      "why": "後面接句子、表示「當…的時候」用 when；during 後面接名詞。"
+     }
     }
    ]
   },
@@ -2214,7 +2522,18 @@
        "en": "People who like bouldering are usually friendly."
       }
      ],
-     "mk": "用 … who … 介紹一個你認識的人。"
+     "mk": "用 … who … 介紹一個你認識的人。",
+     "tq": {
+      "q": "We are looking for a salesperson ------- speaks both English and Japanese.",
+      "o": [
+       "which",
+       "who",
+       "whose",
+       "what"
+      ],
+      "a": 1,
+      "why": "描述「人」用 who。"
+     }
     },
     {
      "t": "that／which：描述「東西」",
@@ -2279,7 +2598,18 @@
        "en": "This is a tool that saves me a lot of time."
       }
      ],
-     "mk": "用 a company that… 描述你理想中的公司。"
+     "mk": "用 a company that… 描述你理想中的公司。",
+     "tq": {
+      "q": "Kyocera is a company ------- produces printers and office equipment.",
+      "o": [
+       "who",
+       "what",
+       "which",
+       "where"
+      ],
+      "a": 2,
+      "why": "描述「公司（東西）」用 which 或 that。"
+     }
     },
     {
      "t": "省略 that：口語最自然的說法",
@@ -2344,7 +2674,18 @@
        "en": "The job I want is in AI sales."
       }
      ],
-     "mk": "用 The … I … 說一樣你最近買的、吃的，或學到的東西。"
+     "mk": "用 The … I … 說一樣你最近買的、吃的，或學到的東西。",
+     "tq": {
+      "q": "The app ------- last year helps me learn English every day.",
+      "o": [
+       "I built",
+       "I building",
+       "built I",
+       "what I built"
+      ],
+      "a": 0,
+      "why": "the app (that) I built：that 可以省略，後面接「主詞＋動詞」。"
+     }
     },
     {
      "t": "what 和 where：「…的東西」「…的地方」",
@@ -2420,7 +2761,18 @@
        "en": "Tell me what you want."
       }
      ],
-     "mk": "用 What I care about most is… 說你做業務最重視的一件事。"
+     "mk": "用 What I care about most is… 說你做業務最重視的一件事。",
+     "tq": {
+      "q": "Our job is to find out ------- our clients really need.",
+      "o": [
+       "that",
+       "which",
+       "what",
+       "who"
+      ],
+      "a": 2,
+      "why": "what＝the thing that（…的東西），前面沒有名詞時用 what。"
+     }
     }
    ]
   },
@@ -2507,7 +2859,18 @@
        "en": "I waited for an hour."
       }
      ],
-     "mk": "用 a 和 an 各造一句，介紹你包包裡的兩樣東西。"
+     "mk": "用 a 和 an 各造一句，介紹你包包裡的兩樣東西。",
+     "tq": {
+      "q": "Mr. Lin has ------- MBA from a university in Taipei.",
+      "o": [
+       "a",
+       "an",
+       "the",
+       "much"
+      ],
+      "a": 1,
+      "why": "MBA 唸 /ɛm/ 開頭（母音），用 an。"
+     }
     },
     {
      "t": "the：大家都知道是「哪一個」",
@@ -2579,7 +2942,18 @@
        "en": "This is the best mango I've ever had."
       }
      ],
-     "mk": "先用 a 介紹一樣東西，下一句再用 the 說明它。"
+     "mk": "先用 a 介紹一樣東西，下一句再用 the 說明它。",
+     "tq": {
+      "q": "------- most important thing in sales is listening to the client.",
+      "o": [
+       "A",
+       "An",
+       "The",
+       "This"
+      ],
+      "a": 2,
+      "why": "最高級（most important）前面要用 the。"
+     }
     },
     {
      "t": "可數和不可數",
@@ -2656,7 +3030,18 @@
        "en": "I have ten years of sales experience."
       }
      ],
-     "mk": "用 advice 或 feedback 造一句，請面試官或朋友給你意見。"
+     "mk": "用 advice 或 feedback 造一句，請面試官或朋友給你意見。",
+     "tq": {
+      "q": "Could you give me some ------- on my presentation?",
+      "o": [
+       "advice",
+       "advices",
+       "an advice",
+       "advises"
+      ],
+      "a": 0,
+      "why": "advice 不可數，不加 s、不加 an。"
+     }
     },
     {
      "t": "複數別忘了加 s",
@@ -2737,7 +3122,18 @@
        "en": "Our company has fifty employees."
       }
      ],
-     "mk": "用 one of the… 說一個你最喜歡的地方或食物。"
+     "mk": "用 one of the… 說一個你最喜歡的地方或食物。",
+     "tq": {
+      "q": "She is one of our most experienced -------.",
+      "o": [
+       "salesperson",
+       "salespeople",
+       "sale",
+       "selling"
+      ],
+      "a": 1,
+      "why": "one of＋複數；salesperson 的複數是 salespeople。"
+     }
     }
    ]
   },
@@ -2810,7 +3206,18 @@
        "en": "I want to go to Chiang Mai in 2027."
       }
      ],
-     "mk": "用 on 和 at 說出你下次上英文課的時間。"
+     "mk": "用 on 和 at 說出你下次上英文課的時間。",
+     "tq": {
+      "q": "The trade fair will begin ------- March 15.",
+      "o": [
+       "in",
+       "at",
+       "on",
+       "to"
+      ],
+      "a": 2,
+      "why": "某一天（日期）用 on。"
+     }
     },
     {
      "t": "地點：in／on／at",
@@ -2889,7 +3296,18 @@
        "en": "He lives in Chiang Mai."
       }
      ],
-     "mk": "說你在哪裡看到一個職缺（on 104、on LinkedIn），以及那家公司在哪裡（in Taipei）。"
+     "mk": "說你在哪裡看到一個職缺（on 104、on LinkedIn），以及那家公司在哪裡（in Taipei）。",
+     "tq": {
+      "q": "You can find more details about the event ------- our website.",
+      "o": [
+       "in",
+       "on",
+       "at",
+       "to"
+      ],
+      "a": 1,
+      "why": "網站上用 on。"
+     }
     },
     {
      "t": "動詞、形容詞＋介系詞：固定搭配",
@@ -2996,7 +3414,18 @@
        "en": "What pants go with this T-shirt?"
       }
      ],
-     "mk": "用 apply for 和 curious about 各造一句。"
+     "mk": "用 apply for 和 curious about 各造一句。",
+     "tq": {
+      "q": "Mr. Wang is applying ------- a sales position at an AI company.",
+      "o": [
+       "to",
+       "for",
+       "at",
+       "with"
+      ],
+      "a": 1,
+      "why": "應徵某個職位：apply for a position（應徵某家公司才用 apply to）。"
+     }
     },
     {
      "t": "for／since／ago／during：時間長度",
@@ -3064,7 +3493,18 @@
        "en": "I arrived in Bangkok three days ago."
       }
      ],
-     "mk": "用 for 和 ago 各造一句，介紹你的工作經歷。"
+     "mk": "用 for 和 ago 各造一句，介紹你的工作經歷。",
+     "tq": {
+      "q": "Ms. Huang has worked at our Taipei office ------- 2019.",
+      "o": [
+       "for",
+       "since",
+       "ago",
+       "during"
+      ],
+      "a": 1,
+      "why": "2019 是起點，用 since；for 後面要接一段時間。"
+     }
     }
    ]
   },
@@ -3125,7 +3565,18 @@
        "en": "If you sign a one-year contract, we can give you 10% off."
       }
      ],
-     "mk": "用 If you…, we can… 寫一句你會跟客戶說的話。"
+     "mk": "用 If you…, we can… 寫一句你會跟客戶說的話。",
+     "tq": {
+      "q": "If the client ------- the contract today, we will start the project next week.",
+      "o": [
+       "will sign",
+       "signs",
+       "signed",
+       "signing"
+      ],
+      "a": 1,
+      "why": "真實條件句：If 後面用現在式，不用 will。"
+     }
     },
     {
      "t": "假設：If＋過去式，would＋動詞",
@@ -3176,7 +3627,18 @@
        "en": "If I could start over, I'd learn English earlier."
       }
      ],
-     "mk": "用 If I were you, I'd… 給朋友一個建議。"
+     "mk": "用 If I were you, I'd… 給朋友一個建議。",
+     "tq": {
+      "q": "If I ------- more time, I would visit our Chiang Mai branch.",
+      "o": [
+       "have",
+       "had",
+       "will have",
+       "having"
+      ],
+      "a": 1,
+      "why": "後面是 would，表示假設（現在不是真的），If 後面用過去式。"
+     }
     },
     {
      "t": "unless／as long as／just in case",
@@ -3237,7 +3699,18 @@
        "en": "Bring some cash, just in case."
       }
      ],
-     "mk": "用 just in case 說你出門或去面試前會多準備什麼。"
+     "mk": "用 just in case 說你出門或去面試前會多準備什麼。",
+     "tq": {
+      "q": "The meeting will start at 10 a.m. ------- the manager's flight is delayed.",
+      "o": [
+       "unless",
+       "if",
+       "because",
+       "so"
+      ],
+      "a": 0,
+      "why": "unless＝除非（if…not）：除非班機延誤，否則十點開始。"
+     }
     },
     {
      "t": "I wish／I'd rather：願望和偏好",
@@ -3298,7 +3771,18 @@
        "en": "I wish it weren't raining today."
       }
      ],
-     "mk": "用 I'd rather… than… 說說你對工作的偏好。"
+     "mk": "用 I'd rather… than… 說說你對工作的偏好。",
+     "tq": {
+      "q": "I'd rather ------- in an office than on a construction site.",
+      "o": [
+       "work",
+       "to work",
+       "working",
+       "worked"
+      ],
+      "a": 0,
+      "why": "would rather 後面接原形動詞，不加 to。"
+     }
     }
    ]
   },
@@ -3382,7 +3866,18 @@
        "en": "I'd like a bigger size."
       }
      ],
-     "mk": "比較你待過的兩份工作：哪一份比較忙、比較有趣。"
+     "mk": "比較你待過的兩份工作：哪一份比較忙、比較有趣。",
+     "tq": {
+      "q": "The new model is ------- than the old one.",
+      "o": [
+       "fast",
+       "faster",
+       "fastest",
+       "more fast"
+      ],
+      "a": 1,
+      "why": "有 than 要用比較級；fast 是短字，加 er。"
+     }
     },
     {
      "t": "最高級：the -est／the most",
@@ -3456,7 +3951,18 @@
        "en": "It was one of the best trips of my life."
       }
      ],
-     "mk": "用 the most 或 the best 說你在泰國最喜歡的一件事。"
+     "mk": "用 the most 或 the best 說你在泰國最喜歡的一件事。",
+     "tq": {
+      "q": "This is ------- popular product in our store.",
+      "o": [
+       "more",
+       "most",
+       "the most",
+       "much"
+      ],
+      "a": 2,
+      "why": "跟店裡所有商品比，用最高級 the most。"
+     }
     },
     {
      "t": "-ed 和 -ing 形容詞",
@@ -3532,7 +4038,18 @@
        "en": "The news is really exciting."
       }
      ],
-     "mk": "用 -ed 和 -ing 各造一句，描述你攀岩或旅行的感覺。"
+     "mk": "用 -ed 和 -ing 各造一句，描述你攀岩或旅行的感覺。",
+     "tq": {
+      "q": "The sales results this quarter were very -------.",
+      "o": [
+       "disappointed",
+       "disappointing",
+       "disappoint",
+       "disappointment"
+      ],
+      "a": 1,
+      "why": "描述「事物讓人有的感覺」用 -ing；-ed 是描述人的感覺。"
+     }
     },
     {
      "t": "形容詞 vs 副詞：good 和 well",
@@ -3606,7 +4123,18 @@
        "en": "I replied to the client quickly."
       }
      ],
-     "mk": "用 well 和 quickly 各造一句，描述你的工作表現。"
+     "mk": "用 well 和 quickly 各造一句，描述你的工作表現。",
+     "tq": {
+      "q": "Our team responded ------- to the client's request.",
+      "o": [
+       "quick",
+       "quicker",
+       "quickly",
+       "quickest"
+      ],
+      "a": 2,
+      "why": "修飾動詞 responded（怎麼回應）要用副詞 quickly。"
+     }
     }
    ]
   }

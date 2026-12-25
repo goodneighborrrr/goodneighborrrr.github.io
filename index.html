@@ -212,6 +212,20 @@ textarea{resize:vertical;min-height:72px;line-height:1.5}
 .signed-out .barrow > *, .signed-out .progress{visibility:hidden}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* grammar course */
+.gtq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.gtq .q{margin:0 0 10px;font-family:var(--font-en);font-size:16.5px;line-height:1.55;overflow-wrap:anywhere}
+.gtq .blank{display:inline-block;min-width:4em;border-bottom:2px solid var(--leaf);color:transparent}
+.gtqo{display:grid;gap:8px}
+.gopt{display:flex;gap:10px;align-items:center;text-align:left;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font-family:var(--font-en);font-size:16px}
+.gopt .gl{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;border:1px solid var(--line);font-family:var(--font-ui,inherit);font-size:12px;font-weight:700;color:var(--muted);flex:none}
+.gopt.right{border-color:var(--leaf);background:var(--leaf-wash)}
+.gopt.right .gl{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+.gopt.wrong{border-color:var(--wrong);background:var(--wrong-wash)}
+.gopt.wrong .gl{background:var(--wrong);color:#fff;border-color:var(--wrong)}
+.gopt:disabled{cursor:default;opacity:1}
+.gtqwhy{margin:10px 0 0;font-size:14px;line-height:1.6}
+.gtqwhy .ok{color:var(--leaf-ink)}.gtqwhy .no{color:var(--wrong)}
+
 .midbtns{justify-self:center;display:flex;gap:8px;min-width:0}
 .midbtns .bankbtn{white-space:nowrap}
 @media (max-width:360px){.midbtns{gap:6px}.midbtns .bankbtn{padding:0 11px}}
@@ -1715,6 +1729,24 @@ Answers: ${JSON.stringify(items)}`;
   };
 }
 
+function gTQHtml(tq, k){
+  if (!tq) return "";
+  const order = [0,1,2,3].sort(() => Math.random() - 0.5), AB = "ABCD";
+  return `<div class="gtq" data-a="${tq.a}"><p class="q" lang="en">${k ? `<b>${k}.</b> ` : ""}${escapeHtml(tq.q).replace("-------", `<span class="blank">________</span>`)}</p>
+    <div class="gtqo">${order.map((oi, j) => `<button type="button" class="gopt" data-i="${oi}"><span class="gl">${AB[j]}</span><span lang="en">${escapeHtml(tq.o[oi])}</span></button>`).join("")}</div>
+    <p class="gtqwhy" hidden></p></div>`;
+}
+function gSetWhy(lessons){ const boxes = panel.querySelectorAll(".gtq"); lessons.filter(l => l.tq).forEach((l, i) => { if (boxes[i]) boxes[i]._why = l.tq.why; }); }
+function gBindTQ(){
+  panel.querySelectorAll(".gtq").forEach(box => box.querySelectorAll(".gopt").forEach(b => b.onclick = () => {
+    if (box.classList.contains("done")) return;
+    box.classList.add("done");
+    const a = +box.dataset.a, ok = +b.dataset.i === a;
+    box.querySelectorAll(".gopt").forEach(x => { x.disabled = true; if (+x.dataset.i === a) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
+    const w = box.querySelector(".gtqwhy"); w.hidden = false;
+    w.innerHTML = `<b class="${ok ? "ok" : "no"}">${ok ? "答對了！" : "答錯了。"}</b> ${escapeHtml(box._why || "")}`;
+  }));
+}
 function gLesson(s){
   const l = s.lesson, w = s.week;
   gShow(`${gHead()}
@@ -1727,7 +1759,9 @@ function gLesson(s){
     <section class="gsec"><h3>你的生活例句</h3>${l.ex.map(e => `<div class="gex"><span class="tag">${escapeHtml(e.tag)}</span><p class="en" lang="en">${escapeHtml(e.en)} ${spkBtn(e.en)}</p><p class="zh">${escapeHtml(e.zh)}</p></div>`).join("")}</section>
     ${l.fx.length ? `<section class="gsec"><h3>你以前說過的（口說練習裡的真實句子）</h3>${l.fx.map(f => `<div class="gfx"><p class="w" lang="en">✗ ${escapeHtml(f.w)}</p><p class="r" lang="en">✓ ${escapeHtml(f.r)}</p><p class="why">${escapeHtml(f.why)}</p></div>`).join("")}</section>` : ""}
     <section class="gsec"><h3>中翻英：先想，再看答案</h3>${gDrillsHtml(l.dr, "d")}</section>
+    ${l.tq ? `<section class="gsec"><h3>多益題（Part 5 單句填空）</h3>${gTQHtml(l.tq)}</section>` : ""}
     ${gPractice(s, l.mk)}`);
+  gSetWhy([l]); gBindTQ();
   gBindPractice(s, l.t, l.pt);
 }
 
@@ -1740,7 +1774,9 @@ function gWeekReview(s){
     <section class="gsec"><h3>回想標準例句</h3>${w.L.map((l, i) => `<div class="gdrill"><p class="q">${i + 1}. ${escapeHtml(l.t)}<br><span style="color:var(--muted)">${escapeHtml(l.m.zh)}</span></p>
       <button class="linkbtn" type="button" data-reveal="m${i}">看答案</button><p class="ans" id="m${i}" hidden lang="en">${escapeHtml(l.m.en)} ${spkBtn(l.m.en)}</p></div>`).join("")}</section>
     <section class="gsec"><h3>混合中翻英</h3>${gDrillsHtml(w.L.map(l => l.dr[1]), "r")}</section>
+    ${w.L.some(l => l.tq) ? `<section class="gsec"><h3>本週多益題</h3>${w.L.map((l, i) => gTQHtml(l.tq, i + 1)).join("")}</section>` : ""}
     ${gPractice(s, `用這週學到的句型，寫 3～4 句話介紹你自己（工作、旅行或最近的生活都可以）。`)}`);
+  gSetWhy(w.L); gBindTQ();
   gBindPractice(s, w.topic, w.L.map(l => l.t));
 }
 
