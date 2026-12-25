@@ -339,6 +339,7 @@ textarea{resize:vertical;min-height:72px;line-height:1.5}
 .gweek li button .i{color:var(--leaf-ink);font-weight:700;text-align:center}
 .gweek li button.done .t{color:var(--muted)}
 .gweek li button.today{background:var(--leaf-wash)}
+.gspk.loading{opacity:.45;animation:gpulse 1s ease-in-out infinite}@keyframes gpulse{50%{opacity:.15}}
 </style>
 </head>
 <body class="signed-out">
@@ -1594,7 +1595,55 @@ function pickVoice(){
   } catch { return null; }
 }
 try { speechSynthesis.onvoiceschanged = () => { gVoice = pickVoice(); }; gVoice = pickVoice(); } catch {}
-function gSpeak(text){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); if (!gVoice) gVoice = pickVoice(); if (gVoice) u.voice = gVoice; u.lang = gVoice ? gVoice.lang : "en-US"; u.rate = 0.95; u.pitch = 1; speechSynthesis.speak(u); } catch {} }
+/* 朗讀：先用 Google AI 的真人感聲音（用主人的 AI 通行碼，唸過的句子存在這台裝置，不會重複花額度）；
+   不能用時（沒通行碼、額度用完、斷線）才退回電腦內建聲音 */
+const TTS_MODELS = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts"];
+const TTS_CACHE = "eq-tts-v1";
+let gAudioCtx = null, gAudioSrc = null, gSpeakSeq = 0;
+function gStopAudio(){ try { gAudioSrc && gAudioSrc.stop(); } catch {} gAudioSrc = null; try { speechSynthesis.cancel(); } catch {} }
+function pcmToWav(bytes, rate = 24000){
+  const h = new ArrayBuffer(44), v = new DataView(h), w = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  w(0, "RIFF"); v.setUint32(4, 36 + bytes.length, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, bytes.length, true);
+  return new Blob([h, bytes], { type: "audio/wav" });
+}
+async function ttsFetch(text){
+  const key = Store.settings.aiKey || ""; if (!key) throw new Error("no key");
+  const url = "https://eq-tts.local/" + encodeURIComponent(text);
+  let cache = null; try { cache = await caches.open(TTS_CACHE); const hit = await cache.match(url); if (hit) return await hit.arrayBuffer(); } catch {}
+  let lastErr = null;
+  for (const model of TTS_MODELS){
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify({ contents: [{ parts: [{ text: "Read this sentence aloud clearly and naturally, at a calm teaching pace, in a friendly American English voice: " + text }] }],
+        generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: "Kore" } } } } }),
+    }).catch(() => null);
+    if (!res || !res.ok){ lastErr = new Error("tts " + (res ? res.status : 0)); continue; }
+    const j = await res.json(); const b64 = j?.candidates?.[0]?.content?.parts?.find(p => p.inlineData)?.inlineData?.data;
+    if (!b64){ lastErr = new Error("tts empty"); continue; }
+    const bin = atob(b64), bytes = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const wav = pcmToWav(bytes);
+    try { cache && await cache.put(url, new Response(wav, { headers: { "Content-Type": "audio/wav" } })); } catch {}
+    return await wav.arrayBuffer();
+  }
+  throw lastErr || new Error("tts");
+}
+function gSpeakLocal(text){ try { const u = new SpeechSynthesisUtterance(text); if (!gVoice) gVoice = pickVoice(); if (gVoice) u.voice = gVoice; u.lang = gVoice ? gVoice.lang : "en-US"; u.rate = 0.95; speechSynthesis.speak(u); } catch {} }
+async function gSpeak(text, btn){
+  const seq = ++gSpeakSeq; gStopAudio();
+  try { gAudioCtx = gAudioCtx || new (window.AudioContext || window.webkitAudioContext)(); if (gAudioCtx.state === "suspended") gAudioCtx.resume(); } catch {}
+  if (!Store.settings.aiKey || !gAudioCtx) return gSpeakLocal(text);
+  btn && btn.classList.add("loading");
+  try {
+    const buf = await ttsFetch(text);
+    const audio = await gAudioCtx.decodeAudioData(buf.slice(0));
+    if (seq !== gSpeakSeq) return;
+    const src = gAudioCtx.createBufferSource(); src.buffer = audio; src.connect(gAudioCtx.destination); src.start(); gAudioSrc = src;
+  } catch (e) {
+    console.warn("AI 朗讀失敗，改用電腦內建聲音", e);
+    if (seq === gSpeakSeq) gSpeakLocal(text);
+  } finally { btn && btn.classList.remove("loading"); }
+}
 const SPK = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>`;
 function spkBtn(text){ return `<button class="gspk" type="button" data-say="${escapeHtml(text)}" aria-label="唸出來">${SPK}</button>`; }
 
@@ -1636,7 +1685,7 @@ function gShow(html){
   panel.scrollTop = 0;
   const x = panel.querySelector(".x"); if (x) x.onclick = closeSheet;
   const back = panel.querySelector("#gBack"); if (back) back.onclick = gHome;
-  panel.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say));
+  panel.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say, b));
   panel.querySelectorAll("[data-reveal]").forEach(b => b.onclick = () => { const t = panel.querySelector("#" + b.dataset.reveal); if (t){ t.hidden = false; b.hidden = true; } });
 }
 const gHead = (back = true) => `<div class="phead">${back ? `<button class="linkbtn" id="gBack">‹ 文法課</button>` : `<h2>文法課</h2>`}<button class="x" aria-label="關閉">×</button></div>`;
@@ -1732,7 +1781,7 @@ Answers: ${JSON.stringify(items)}`;
       box.innerHTML = `<div class="gfb">${items.map((x, i) => { const r = res[i] || {}; const ok = r.ok === true;
         return `<div class="gfi ${ok ? "ok" : "no"}"><p class="mine" lang="en">${ok ? "✓" : "✗"} ${escapeHtml(x.a)}</p>${ok ? "" : `<p class="fix" lang="en">→ ${escapeHtml(r.fixed || "")} ${r.fixed ? spkBtn(r.fixed) : ""}</p><p class="why">${escapeHtml(r.why || "")}</p><button class="linkbtn" type="button" data-note="${i}">存進錯誤本</button>`}</div>`; }).join("")}
         ${j.tip ? `<p class="gtip">${escapeHtml(j.tip)}</p>` : ""}</div>`;
-      box.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say));
+      box.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say, b));
       box.querySelectorAll("[data-note]").forEach(b => b.onclick = async () => {
         const x = items[+b.dataset.note], r = res[+b.dataset.note] || {};
         const st = gState(); st.notes.unshift({ d: dKey(), w: x.a, r: r.fixed || x.key, why: r.why || "", src: s.title }); await gSave(st);
