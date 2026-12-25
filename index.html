@@ -1581,7 +1581,20 @@ function updateGramDot(){
   const st = gState(), t = dKey(), next = gSessions(st).find(s => !st.done[s.id]);
   b.querySelector(".gdot").hidden = !((next && next.date <= t) || gDue(st).length);
 }
-function gSpeak(text){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = 0.9; speechSynthesis.speak(u); } catch {} }
+/* 挑一個正常的英文聲音：Mac 會有一些搞笑或沙啞的特效聲音（Albert、Bad News、Whisper…），要避開 */
+const ODD_VOICES = /albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|grandma|grandpa|rocko|shelley|sandy|flo|eddy|reed|hysterical|deranged|pipe|princess/i;
+const GOOD_VOICES = ["Samantha", "Ava", "Allison", "Susan", "Alex", "Nicky", "Zoe", "Evan", "Tom", "Google US English", "Microsoft Aria", "Microsoft Jenny", "Microsoft Guy"];
+let gVoice = null;
+function pickVoice(){
+  try {
+    const vs = speechSynthesis.getVoices().filter(v => /^en[-_](US|GB|AU|CA)/i.test(v.lang) && !ODD_VOICES.test(v.name));
+    if (!vs.length) return null;
+    const score = v => { let i = GOOD_VOICES.findIndex(n => v.name.includes(n)); let sc = i < 0 ? 50 : i; if (/premium|enhanced|natural/i.test(v.name)) sc -= 20; if (!/en[-_]US/i.test(v.lang)) sc += 10; return sc; };
+    return vs.sort((a, b) => score(a) - score(b))[0];
+  } catch { return null; }
+}
+try { speechSynthesis.onvoiceschanged = () => { gVoice = pickVoice(); }; gVoice = pickVoice(); } catch {}
+function gSpeak(text){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); if (!gVoice) gVoice = pickVoice(); if (gVoice) u.voice = gVoice; u.lang = gVoice ? gVoice.lang : "en-US"; u.rate = 0.95; u.pitch = 1; speechSynthesis.speak(u); } catch {} }
 const SPK = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>`;
 function spkBtn(text){ return `<button class="gspk" type="button" data-say="${escapeHtml(text)}" aria-label="唸出來">${SPK}</button>`; }
 
