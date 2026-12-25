@@ -916,7 +916,7 @@ function renderLogin(mode = "login", note = ""){
 
 /* ---------- 彈出視窗 ---------- */
 const sheet = $("#sheet"), panel = $("#panel");
-let lastFocus = null, bankOpen = false, bankQuery = "", bankTab = "study";
+let lastFocus = null, sheetSticky = false, bankOpen = false, bankQuery = "", bankTab = "study";
 function openSheet(html){
   lastFocus = document.activeElement;
   panel.innerHTML = `<div class="grab"></div>` + html;
@@ -926,11 +926,12 @@ function openSheet(html){
   const x = panel.querySelector(".x"); if (x) x.onclick = closeSheet;
 }
 function closeSheet(){
-  bankOpen = false;
+  bankOpen = false; sheetSticky = false; gFlushWork();
   sheet.hidden = true; panel.innerHTML = ""; document.body.style.overflow = "";
   if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
 }
-sheet.addEventListener("click", e => { if (e.target === sheet) closeSheet(); });
+/* 文法課打開時，點到視窗外面不會關掉（避免寫到一半不小心跳出去）；要關請按右上角 × */
+sheet.addEventListener("click", e => { if (e.target === sheet && !sheetSticky) closeSheet(); });
 
 function banner(text){
   document.querySelectorAll(".banner").forEach(b => b.remove());
@@ -1563,7 +1564,7 @@ function dKey(d = new Date()){ const p = n => String(n).padStart(2,"0"); return 
 function dParse(k){ const [y, m, d] = String(k).split("-").map(Number); return new Date(y, m - 1, d); }
 function dAdd(k, n){ const d = dParse(k); d.setDate(d.getDate() + n); return dKey(d); }
 function dLabel(k){ const d = dParse(k); return `${d.getMonth()+1}/${d.getDate()}（${DOW[d.getDay()]}）`; }
-function gState(){ const g = Store.settings.grammar || {}; return { start: g.start || (GR && GR.defaultStart) || dKey(), done: { ...(g.done || {}) }, rev: { ...(g.rev || {}) }, notes: (g.notes || []).slice() }; }
+function gState(){ const g = Store.settings.grammar || {}; return { start: g.start || (GR && GR.defaultStart) || dKey(), done: { ...(g.done || {}) }, rev: { ...(g.rev || {}) }, notes: (g.notes || []).slice(), work: { ...(g.work || {}) } }; }
 function gSave(st){ Store.settings.grammar = st; updateGramDot(); return Store.saveSettings({ grammar: st }); }
 function gSessions(st = gState()){
   const out = [];
@@ -1684,14 +1685,14 @@ function gShow(html){
   panel.innerHTML = `<div class="grab"></div>` + html;
   panel.scrollTop = 0;
   const x = panel.querySelector(".x"); if (x) x.onclick = closeSheet;
-  const back = panel.querySelector("#gBack"); if (back) back.onclick = gHome;
+  const back = panel.querySelector("#gBack"); if (back) back.onclick = () => { gFlushWork(); gHome(); };
   panel.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say, b));
   panel.querySelectorAll("[data-reveal]").forEach(b => b.onclick = () => { const t = panel.querySelector("#" + b.dataset.reveal); if (t){ t.hidden = false; b.hidden = true; } });
 }
 const gHead = (back = true) => `<div class="phead">${back ? `<button class="linkbtn" id="gBack">‹ 文法課</button>` : `<h2>文法課</h2>`}<button class="x" aria-label="關閉">×</button></div>`;
 
 async function openGrammar(){
-  openSheet(`${gHead(false)}<p class="loading"><span class="dot"></span>載入課程…</p>`);
+  openSheet(`${gHead(false)}<p class="loading"><span class="dot"></span>載入課程…</p>`); sheetSticky = true;
   try { await loadGrammar(); } catch { gShow(`${gHead(false)}<p class="note err">課程讀不到，請按左上角重新整理再試一次。</p>`); return; }
   gHome();
 }
@@ -1730,6 +1731,7 @@ function gOpen(id){ const s = gSessions().find(x => x.id === id); if (!s) return
 
 function gDoneBtn(s){ const st = gState(); return st.done[s.id] ? `<p class="hint">✓ 已在 ${dLabel(st.done[s.id])} 完成。再上一次也很好！</p><button class="primary" id="gDone">回到文法課</button>` : `<button class="primary" id="gDone">完成這一堂 ✓</button>`; }
 async function gFinish(s){
+  gFlushWork();
   const st = gState();
   if (st.done[s.id]) return gHome();
   const t = dKey(); st.done[s.id] = t;
@@ -1743,15 +1745,15 @@ async function gFinish(s){
 function gDrillsHtml(drills, prefix){
   return drills.map((d, i) => `<div class="gdrill">
       <p class="q">${i + 1}. ${escapeHtml(d.zh)}</p>
-      <textarea class="en gans" data-q="${escapeHtml(d.zh)}" data-key="${escapeHtml(d.en)}" rows="2" placeholder="先自己翻成英文" autocapitalize="sentences"></textarea>
+      <textarea class="en gans" data-k="${prefix}${i}" data-q="${escapeHtml(d.zh)}" data-key="${escapeHtml(d.en)}" rows="2" placeholder="先自己翻成英文" autocapitalize="sentences"></textarea>
       <button class="linkbtn" type="button" data-reveal="${prefix}a${i}">看答案</button>
       <p class="ans" id="${prefix}a${i}" hidden lang="en">${escapeHtml(d.en)} ${spkBtn(d.en)}</p></div>`).join("");
 }
 function gPractice(s, makePrompt){
   return `<section class="gsec"><h3>換你造句</h3><p class="gmk">${escapeHtml(makePrompt)}</p>
-    <textarea class="en" id="gMake" rows="3" placeholder="用英文寫，寫錯沒關係"></textarea>
+    <textarea class="en" id="gMake" data-k="make" rows="3" placeholder="用英文寫，寫錯沒關係"></textarea>
     <div class="row gbtns" style="margin-top:10px"><button class="ghost grow" id="gCheck" type="button">AI 幫我批改</button><button class="ghost grow" id="gCopy" type="button">複製給 Claude</button></div>
-    <div id="gAI"></div></section>${gDoneBtn(s)}`;
+    <div id="gAI"></div></section><p class="hint" id="gSaved"></p>${gDoneBtn(s)}`;
 }
 function gCollect(){
   const items = [...panel.querySelectorAll(".gans")].filter(t => t.value.trim()).map(t => ({ q: t.dataset.q, key: t.dataset.key, a: t.value.trim() }));
@@ -1778,17 +1780,67 @@ Return ONLY JSON: {"items":[{"ok":true or false,"fixed":"the corrected, natural 
 Answers: ${JSON.stringify(items)}`;
     try {
       const j = await AI.call(prompt, 0.2), res = Array.isArray(j.items) ? j.items : [];
-      box.innerHTML = `<div class="gfb">${items.map((x, i) => { const r = res[i] || {}; const ok = r.ok === true;
-        return `<div class="gfi ${ok ? "ok" : "no"}"><p class="mine" lang="en">${ok ? "✓" : "✗"} ${escapeHtml(x.a)}</p>${ok ? "" : `<p class="fix" lang="en">→ ${escapeHtml(r.fixed || "")} ${r.fixed ? spkBtn(r.fixed) : ""}</p><p class="why">${escapeHtml(r.why || "")}</p><button class="linkbtn" type="button" data-note="${i}">存進錯誤本</button>`}</div>`; }).join("")}
-        ${j.tip ? `<p class="gtip">${escapeHtml(j.tip)}</p>` : ""}</div>`;
-      box.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say, b));
-      box.querySelectorAll("[data-note]").forEach(b => b.onclick = async () => {
-        const x = items[+b.dataset.note], r = res[+b.dataset.note] || {};
-        const st = gState(); st.notes.unshift({ d: dKey(), w: x.a, r: r.fixed || x.key, why: r.why || "", src: s.title }); await gSave(st);
-        b.textContent = "✓ 已存進錯誤本"; b.disabled = true;
-      });
+      const ai = { items, res, tip: j.tip || "", d: dKey() };
+      gWorkSave(s.id, { ai }, true);
+      gRenderAI(s, ai);
     } catch (e){ box.innerHTML = `<p class="note err">${escapeHtml(e.userMessage || "AI 暫時不能用，可以按「複製給 Claude」改請 Claude 批改。")}</p>`; }
   };
+}
+
+/* 作答紀錄：每堂課寫過的答案、看過的答案、多益題選了哪個、AI 批改結果，都存在雲端，回來複查看得到 */
+let gWorkTimer = null, gWorkPending = null;
+function gWorkGet(id){ const w = (Store.settings.grammar || {}).work || {}; return w[id] || null; }
+function gWorkSave(id, patch, now){
+  const g = Store.settings.grammar || {}, work = { ...(g.work || {}) };
+  work[id] = { ...(work[id] || {}), ...patch, t: dKey() };
+  Store.settings.grammar = { ...g, work };
+  gWorkPending = id; clearTimeout(gWorkTimer);
+  const ind = $("#gSaved"); if (ind) ind.textContent = "儲存中…";
+  if (now) gFlushWork(); else gWorkTimer = setTimeout(gFlushWork, 800);
+}
+window.addEventListener("pagehide", () => gFlushWork());
+function gFlushWork(){
+  clearTimeout(gWorkTimer); const id = gWorkPending; if (!id) return; gWorkPending = null;
+  const w = ((Store.settings.grammar || {}).work || {})[id]; if (!w) return;
+  Store.saveSettings({ grammar: { work: { [id]: w } } })
+    .then(() => { const ind = $("#gSaved"); if (ind) ind.textContent = "✓ 已自動儲存"; })
+    .catch(() => { const ind = $("#gSaved"); if (ind) ind.textContent = "沒存到，請檢查網路"; });
+}
+function gRenderAI(s, ai){
+  const box = $("#gAI"); if (!box || !ai) return;
+  const items = ai.items || [], res = ai.res || [];
+  box.innerHTML = `<div class="gfb">${ai.d ? `<p class="gtip" style="margin:0 0 8px;color:var(--muted)">AI 批改（${dLabel(ai.d)}）</p>` : ""}${items.map((x, i) => { const r = res[i] || {}; const ok = r.ok === true;
+    return `<div class="gfi ${ok ? "ok" : "no"}"><p class="q" style="font-size:13px;color:var(--muted);margin:0 0 2px">${escapeHtml(x.q)}</p><p class="mine" lang="en">${ok ? "✓" : "✗"} ${escapeHtml(x.a)}</p>${ok ? "" : `<p class="fix" lang="en">→ ${escapeHtml(r.fixed || "")} ${r.fixed ? spkBtn(r.fixed) : ""}</p><p class="why">${escapeHtml(r.why || "")}</p><button class="linkbtn" type="button" data-note="${i}">存進錯誤本</button>`}</div>`; }).join("")}
+    ${ai.tip ? `<p class="gtip">${escapeHtml(ai.tip)}</p>` : ""}</div>`;
+  box.querySelectorAll("[data-say]").forEach(b => b.onclick = () => gSpeak(b.dataset.say, b));
+  const saved = gState().notes;
+  box.querySelectorAll("[data-note]").forEach(b => {
+    const x = items[+b.dataset.note], r = res[+b.dataset.note] || {};
+    if (saved.some(n => n.w === x.a && n.src === s.title)){ b.textContent = "✓ 已存進錯誤本"; b.disabled = true; return; }
+    b.onclick = async () => {
+      const st = gState(); st.notes.unshift({ d: dKey(), w: x.a, r: r.fixed || x.key, why: r.why || "", src: s.title }); await gSave(st);
+      b.textContent = "✓ 已存進錯誤本"; b.disabled = true;
+    };
+  });
+}
+function gBindWork(s){
+  const w = gWorkGet(s.id) || {};
+  // 填回答案
+  panel.querySelectorAll("textarea[data-k]").forEach(t => {
+    const k = t.dataset.k; if (w.ans && w.ans[k]) t.value = w.ans[k];
+    t.addEventListener("input", () => { const cur = gWorkGet(s.id) || {}; gWorkSave(s.id, { ans: { ...(cur.ans || {}), [k]: t.value } }); });
+  });
+  // 看過的答案
+  (w.shown || []).forEach(id => { const a = panel.querySelector("#" + id), b = panel.querySelector(`[data-reveal="${id}"]`); if (a) a.hidden = false; if (b) b.hidden = true; });
+  panel.querySelectorAll("[data-reveal]").forEach(b => b.addEventListener("click", () => { const cur = gWorkGet(s.id) || {}; const sh = new Set(cur.shown || []); sh.add(b.dataset.reveal); gWorkSave(s.id, { shown: [...sh] }, true); }));
+  // 多益題
+  panel.querySelectorAll(".gtq").forEach((box, i) => {
+    const pick = w.tq && w.tq[i]; if (pick != null){ const b = box.querySelector(`.gopt[data-i="${pick}"]`); if (b) gMarkTQ(box, b); }
+    box.querySelectorAll(".gopt").forEach(b => b.addEventListener("click", () => { const cur = gWorkGet(s.id) || {}; gWorkSave(s.id, { tq: { ...(cur.tq || {}), [i]: +b.dataset.i } }, true); }));
+  });
+  // AI 批改
+  if (w.ai) gRenderAI(s, w.ai);
+  const ind = $("#gSaved"); if (ind) ind.textContent = w.t ? `上次作答：${dLabel(w.t)}・會自動儲存` : "寫的答案會自動儲存";
 }
 
 function gTQHtml(tq, k){
@@ -1800,14 +1852,17 @@ function gTQHtml(tq, k){
 }
 function gSetWhy(lessons){ const boxes = panel.querySelectorAll(".gtq"); lessons.filter(l => l.tq).forEach((l, i) => { if (boxes[i]) boxes[i]._why = l.tq.why; }); }
 function gBindTQ(){
-  panel.querySelectorAll(".gtq").forEach(box => box.querySelectorAll(".gopt").forEach(b => b.onclick = () => {
+  panel.querySelectorAll(".gtq").forEach(box => box.querySelectorAll(".gopt").forEach(b => b.onclick = () => gMarkTQ(box, b)));
+}
+function gMarkTQ(box, b){
+  {
     if (box.classList.contains("done")) return;
     box.classList.add("done");
     const a = +box.dataset.a, ok = +b.dataset.i === a;
     box.querySelectorAll(".gopt").forEach(x => { x.disabled = true; if (+x.dataset.i === a) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
     const w = box.querySelector(".gtqwhy"); w.hidden = false;
     w.innerHTML = `<b class="${ok ? "ok" : "no"}">${ok ? "答對了！" : "答錯了。"}</b> ${escapeHtml(box._why || "")}`;
-  }));
+  }
 }
 function gLesson(s){
   const l = s.lesson, w = s.week;
@@ -1824,7 +1879,7 @@ function gLesson(s){
     ${l.tq ? `<section class="gsec"><h3>多益題（Part 5 單句填空）</h3>${gTQHtml(l.tq)}</section>` : ""}
     ${gPractice(s, l.mk)}`);
   gSetWhy([l]); gBindTQ();
-  gBindPractice(s, l.t, l.pt);
+  gBindPractice(s, l.t, l.pt); gBindWork(s);
 }
 
 function gWeekReview(s){
@@ -1839,7 +1894,7 @@ function gWeekReview(s){
     ${w.L.some(l => l.tq) ? `<section class="gsec"><h3>本週多益題</h3>${w.L.map((l, i) => gTQHtml(l.tq, i + 1)).join("")}</section>` : ""}
     ${gPractice(s, `用這週學到的句型，寫 3～4 句話介紹你自己（工作、旅行或最近的生活都可以）。`)}`);
   gSetWhy(w.L); gBindTQ();
-  gBindPractice(s, w.topic, w.L.map(l => l.t));
+  gBindPractice(s, w.topic, w.L.map(l => l.t)); gBindWork(s);
 }
 
 function gSong(s){
