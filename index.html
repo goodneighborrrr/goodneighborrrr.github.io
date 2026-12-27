@@ -148,6 +148,11 @@ main{padding-block:20px 48px}
 .panel{width:100%;max-width:600px;max-height:92%;overflow:auto;background:var(--paper);border-radius:20px 20px 0 0;padding-block:8px calc(24px + env(safe-area-inset-bottom,0px));padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));animation:up .22s ease}
 @media (min-width:640px){.sheet{align-items:center}.panel{border-radius:20px;max-height:86%}}
 @keyframes up{from{transform:translateY(24px)}}
+/* 文法課：整個畫面都是課程，看不到後面的單字題 */
+.sheet.full{background:var(--paper);align-items:stretch}
+.sheet.full .panel{max-height:none;height:100%;border-radius:0;animation:none;padding-top:max(14px,env(safe-area-inset-top,0px))}
+.sheet.full .grab{display:none}
+@media (min-width:640px){.sheet.full .panel{max-height:none}}
 .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 10px}
 .phead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
 .phead h2{margin:0;font-size:18px}
@@ -926,7 +931,7 @@ function openSheet(html){
   const x = panel.querySelector(".x"); if (x) x.onclick = closeSheet;
 }
 function closeSheet(){
-  bankOpen = false; sheetSticky = false; gFlushWork();
+  bankOpen = false; sheetSticky = false; sheet.classList.remove("full"); gFlushWork();
   sheet.hidden = true; panel.innerHTML = ""; document.body.style.overflow = "";
   if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
 }
@@ -1692,7 +1697,7 @@ function gShow(html){
 const gHead = (back = true) => `<div class="phead">${back ? `<button class="linkbtn" id="gBack">‹ 文法課</button>` : `<h2>文法課</h2>`}<button class="x" aria-label="關閉">×</button></div>`;
 
 async function openGrammar(){
-  openSheet(`${gHead(false)}<p class="loading"><span class="dot"></span>載入課程…</p>`); sheetSticky = true;
+  openSheet(`${gHead(false)}<p class="loading"><span class="dot"></span>載入課程…</p>`); sheetSticky = true; sheet.classList.add("full");
   try { await loadGrammar(); } catch { gShow(`${gHead(false)}<p class="note err">課程讀不到，請按左上角重新整理再試一次。</p>`); return; }
   gHome();
 }
