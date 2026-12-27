@@ -1324,7 +1324,7 @@ function openBank(){
 /* ---------- AI（Google Gemini 免費版） ---------- */
 const AI = {
   models: ["gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"],
-  async call(prompt, temperature = 0.8){
+  async call(prompt, temperature = 0.8, opts = {}){
     const key = Store.settings.aiKey || "";
     if (!key){ const e = new Error("no key"); e.userMessage = "還沒有設定 AI 通行碼（在單字庫最下面的設定），先自己輸入中文意思和一個例句。"; throw e; }
     let res, lastStatus = 0;
@@ -1332,11 +1332,16 @@ const AI = {
     const wait = ms => new Promise(r => setTimeout(r, ms));
     outer: for (const model of this.models){
       for (let attempt = 0; attempt < 2; attempt++){
+        if (opts.deadline && Date.now() > opts.deadline){ lastStatus = lastStatus || 504; break outer; }
+        opts.onTry && opts.onTry(model, attempt);
+        // 每次最多等 opts.timeout 秒（預設 40 秒），Google 沒回應就換下一個，不會一直卡住
+        const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), Math.max(3000, Math.min((opts.timeout || 40) * 1000, opts.deadline ? opts.deadline - Date.now() : 1e9)));
         res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-          method: "POST",
+          method: "POST", signal: ctl.signal,
           headers: { "Content-Type": "application/json", "x-goog-api-key": key },
           body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature } }),
         }).catch(() => null);
+        clearTimeout(timer);
         if (res && res.ok) break outer;
         lastStatus = res ? res.status : 0;
         if ([400, 401, 403].includes(lastStatus)) break outer;          // 通行碼的問題，換 AI 也沒用
@@ -1350,9 +1355,10 @@ const AI = {
       const e = new Error("http " + lastStatus); e.status = lastStatus;
       e.userMessage = lastStatus === 429 ? "今天的 AI 免費額度用完了，先自己輸入中文和例句，或請 Claude 幫你加。"
         : (lastStatus === 400 || lastStatus === 401 || lastStatus === 403) ? "AI 通行碼好像不對，請到單字庫最下面的設定重新貼一次。"
+        : lastStatus === 504 ? "AI 等太久沒有回應，可能是網路比較慢或 Google 太忙。再按一次，或按「複製給 Claude」請 Claude 批改。"
         : (lastStatus === 503 || lastStatus === 500) ? "Google 的 AI 現在太多人在用，過幾分鐘再按一次就好；急的話也可以先自己輸入。"
         : "AI 暫時沒辦法使用，請先自己輸入中文和一個例句。";
-      e.userMessage += `（Google 回覆：${lastStatus || "連不上"}${detail ? "｜" + detail : ""}）`;
+      if (lastStatus !== 504) e.userMessage += `（Google 回覆：${lastStatus || "連不上"}${detail ? "｜" + detail : ""}）`;
       throw e;
     }
     const data = await res.json();
@@ -1776,7 +1782,11 @@ function gBindPractice(s, topic, points){
   $("#gCheck").onclick = async () => {
     const items = gCollect(), box = $("#gAI");
     if (!items.length){ toast("先寫一句再請 AI 批改"); return; }
-    box.innerHTML = `<p class="note loading"><span class="dot"></span>AI 批改中，大約 10 秒…</p>`;
+    const t0 = Date.now(), btn = $("#gCheck"); btn.disabled = true;
+    let tryNo = 0;
+    box.innerHTML = `<p class="note loading"><span class="dot"></span><span id="gAIMsg">AI 批改中，大約 10 秒…</span></p>`;
+    const tick = setInterval(() => { const m = $("#gAIMsg"); if (!m) return clearInterval(tick); const sec = Math.round((Date.now() - t0) / 1000);
+      m.textContent = `AI 批改中…已經 ${sec} 秒${tryNo > 1 ? `（Google 比較忙，換第 ${tryNo} 個 AI 試試）` : ""}`; }, 1000);
     const prompt = `You are a warm, clear English teacher for Sam, a Taiwanese adult learner (intermediate level) who is learning grammar.
 Today's grammar point: "${topic}". Key rules: ${points.join(" / ")}
 Check each answer below. "q" is the Chinese meaning he wanted to say (or "自己造句" for a free sentence about his own life), "key" is a model answer (other correct wordings are fine), "a" is what he wrote.
@@ -1784,11 +1794,13 @@ Judge whether "a" is correct, natural English that says what "q" means. Ignore c
 Return ONLY JSON: {"items":[{"ok":true or false,"fixed":"the corrected, natural English (keep his idea; same as his sentence if already fine)","why":"Traditional Chinese (Taiwan), one short plain sentence explaining the main fix; empty string if ok"}],"tip":"one short encouraging sentence in Traditional Chinese (Taiwan)"}
 Answers: ${JSON.stringify(items)}`;
     try {
-      const j = await AI.call(prompt, 0.2), res = Array.isArray(j.items) ? j.items : [];
-      const ai = { items, res, tip: j.tip || "", d: dKey() };
+      const j = await AI.call(prompt, 0.2, { timeout: 30, deadline: t0 + 75000, onTry: () => { tryNo++; } }), res = Array.isArray(j.items) ? j.items : [];
+      clearInterval(tick); btn.disabled = false;
+      // 存雲端前把空的欄位拿掉（雲端不接受「沒有值」）
+      const ai = JSON.parse(JSON.stringify({ items, res: res.map(r => ({ ok: r && r.ok === true, fixed: (r && r.fixed) || "", why: (r && r.why) || "" })), tip: j.tip || "", d: dKey() }));
       gWorkSave(s.id, { ai }, true);
       gRenderAI(s, ai);
-    } catch (e){ box.innerHTML = `<p class="note err">${escapeHtml(e.userMessage || "AI 暫時不能用，可以按「複製給 Claude」改請 Claude 批改。")}</p>`; }
+    } catch (e){ clearInterval(tick); btn.disabled = false; console.error("AI 批改失敗", e); box.innerHTML = `<p class="note err">${escapeHtml(e.userMessage || "AI 暫時不能用，可以按「複製給 Claude」改請 Claude 批改。")}</p>`; }
   };
 }
 
@@ -1807,9 +1819,9 @@ window.addEventListener("pagehide", () => gFlushWork());
 function gFlushWork(){
   clearTimeout(gWorkTimer); const id = gWorkPending; if (!id) return; gWorkPending = null;
   const w = ((Store.settings.grammar || {}).work || {})[id]; if (!w) return;
-  Store.saveSettings({ grammar: { work: { [id]: w } } })
-    .then(() => { const ind = $("#gSaved"); if (ind) ind.textContent = "✓ 已自動儲存"; })
-    .catch(() => { const ind = $("#gSaved"); if (ind) ind.textContent = "沒存到，請檢查網路"; });
+  const fail = () => { const ind = $("#gSaved"); if (ind) ind.textContent = "沒存到，請檢查網路"; };
+  try { Store.saveSettings({ grammar: { work: { [id]: JSON.parse(JSON.stringify(w)) } } })
+    .then(() => { const ind = $("#gSaved"); if (ind) ind.textContent = "✓ 已自動儲存"; }).catch(fail); } catch (e){ console.error(e); fail(); }
 }
 function gRenderAI(s, ai){
   const box = $("#gAI"); if (!box || !ai) return;
