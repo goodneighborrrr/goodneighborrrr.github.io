@@ -1567,7 +1567,7 @@ async function autoLearnOld(){
 }
 
 /* ---------- 文法課（只給主人用）：課程內容在 grammar.json，進度存在雲端 settings.grammar ----------
-   每週：週一～週四新課、週五複習、週六 U2 歌曲任務、週日休息。學完的課在 1、3、7 天後自動排複習。 */
+   每週：週一～週四新課、週五複習、週六週日休息。學完的課在 1、3、7 天後自動排複習。 */
 let GR = null;
 async function loadGrammar(){ if (GR) return GR; const r = await fetch(`grammar.json?t=${Date.now()}`, { cache: "no-store" }); if (!r.ok) throw new Error("grammar " + r.status); GR = await r.json(); return GR; }
 const DOW = ["日","一","二","三","四","五","六"];
@@ -1583,7 +1583,6 @@ function gSessions(st = gState()){
     const base = dAdd(st.start, wi * 7);
     w.L.forEach((l, li) => out.push({ id: `w${wi+1}-${li+1}`, kind: "lesson", w: wi + 1, n: li + 1, title: l.t, lesson: l, week: w, date: dAdd(base, li) }));
     out.push({ id: `w${wi+1}-r`, kind: "review", w: wi + 1, title: `第 ${wi+1} 週總複習`, week: w, date: dAdd(base, 4) });
-    out.push({ id: `w${wi+1}-s`, kind: "song", w: wi + 1, title: `歌曲任務：${w.song.t}`, week: w, date: dAdd(base, 5) });
   });
   return out;
 }
@@ -1720,7 +1719,7 @@ function gHome(){
   else if (dParse(t).getDay() === 0 && (!next || next.date > t)) status = `今天星期日，是休息日 😌`;
   else status = next.date > t ? `今天的課已經完成，明天見！` : `今天的進度：<b>${escapeHtml(next.title)}</b>`;
   const nextCard = next ? `<button class="gnext" id="gNext">
-      <span class="k">${next.kind === "lesson" ? `第 ${next.w} 週・第 ${next.n} 堂` : next.kind === "review" ? `第 ${next.w} 週・週五總複習` : `第 ${next.w} 週・週六歌曲任務`}・預定 ${dLabel(next.date)}</span>
+      <span class="k">${next.kind === "lesson" ? `第 ${next.w} 週・第 ${next.n} 堂` : `第 ${next.w} 週・週五總複習`}・預定 ${dLabel(next.date)}</span>
       <span class="t">${escapeHtml(next.title)}</span><span class="s">${escapeHtml(next.week.topic)}</span><span class="go">開始上課 →</span></button>` : "";
   gShow(`${gHead(false)}
     <div class="gsum">
@@ -1738,7 +1737,7 @@ function gHome(){
   $("#gAll").onclick = gOverview; $("#gNotes").onclick = gNotesView;
 }
 
-function gOpen(id){ const s = gSessions().find(x => x.id === id); if (!s) return gHome(); if (s.kind === "lesson") gLesson(s); else if (s.kind === "review") gWeekReview(s); else gSong(s); }
+function gOpen(id){ const s = gSessions().find(x => x.id === id); if (!s) return gHome(); if (s.kind === "lesson") gLesson(s); else gWeekReview(s); }
 
 function gDoneBtn(s){ const st = gState(); return st.done[s.id] ? `<p class="hint">✓ 已在 ${dLabel(st.done[s.id])} 完成。再上一次也很好！</p><button class="primary" id="gDone">回到文法課</button>` : `<button class="primary" id="gDone">完成這一堂 ✓</button>`; }
 async function gFinish(s){
@@ -1912,22 +1911,6 @@ function gWeekReview(s){
     ${gPractice(s, `用這週學到的句型，寫 3～4 句話介紹你自己（工作、旅行或最近的生活都可以）。`)}`);
   gSetWhy(w.L); gBindTQ();
   gBindPractice(s, w.topic, w.L.map(l => l.t)); gBindWork(s);
-}
-
-function gSong(s){
-  const w = s.week, q = encodeURIComponent(`U2 ${w.song.t} lyrics`);
-  gShow(`${gHead()}
-    <p class="gkick">第 ${s.w} 週・週六歌曲任務・${escapeHtml(w.topic)}</p>
-    <h2 class="gtitle" lang="en">U2 — ${escapeHtml(w.song.t)}</h2>
-    <div class="gmodel" style="margin-top:12px"><p class="zh" style="color:var(--ink);font-size:15px;line-height:1.7">${escapeHtml(w.song.n)}</p></div>
-    <section class="gsec"><h3>今天的任務（約 15 分鐘）</h3><ol class="gpts">
-      <li>找有歌詞的版本，邊看邊聽兩遍：<a href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">在 YouTube 搜尋</a></li>
-      <li>找出這週學的句型（${escapeHtml(w.topic)}）出現在哪幾句。</li>
-      <li>把那句貼給 Claude，說「幫我拆這句」，我會用這週的文法幫你解析。</li>
-      <li>跟著唱一段，練連音。</li></ol></section>
-    <section class="gsec"><h3>這週的 4 個重點</h3><ul class="gpts">${w.L.map(l => `<li>${escapeHtml(l.t)}</li>`).join("")}</ul></section>
-    ${gDoneBtn(s)}`);
-  $("#gDone").onclick = () => gFinish(s);
 }
 
 function gReview(ids){
